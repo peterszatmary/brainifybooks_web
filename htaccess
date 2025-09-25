@@ -1,0 +1,4 @@
+RewriteEngine On
+
+RewriteRule ^word-search/2025/mix$ https://www.amazon.com/review/create-review/?asin=B0FF35266X [R=301,L]
+RewriteRule ^word-search/2025/famous-food$ https://www.amazon.com/review/create-review/?asin=B0FF35266X [R=301,L]
