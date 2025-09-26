@@ -255,6 +255,17 @@
             top: 2rem;
         }
 
+        .article-form-container {
+                background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(15px);
+            border: 1px solid rgba(34, 197, 94, 0.1);
+            border-radius: 20px;
+            padding: 2rem;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.04);
+            position: sticky;
+            top: 2rem;
+            }
+
         .form-title {
             font-size: 1.5rem;
             font-weight: 700;
@@ -356,4 +367,135 @@
                 margin: 0 auto;
                 padding: 2.5rem;
             }
+            .article-form-container {
+                position: static;
+                width: 100%;
+                max-width: 100%;
+                margin: 0 auto;
+                padding: 1rem;
+            }
         }
+
+        #cookie-banner {
+  position: fixed;
+  left: 20px;
+  right: 20px;
+  bottom: 20px;
+  z-index: 9999;
+  background: rgba(255,255,255,0.96);
+  border: 1px solid rgba(34,197,94,0.2);
+  box-shadow: 0 20px 40px rgba(34,197,94,0.15);
+  border-radius: 16px;
+  padding: 14px;
+  backdrop-filter: blur(8px);
+}
+
+.cookie-inner {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.cookie-text {
+  margin: 0;
+  color: #1f2937;
+  max-width: 800px;
+}
+
+.cookie-link {
+  color: #15803d;
+  text-decoration: underline;
+}
+
+.cookie-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.cookie-btn {
+  background: linear-gradient(135deg, #22c55e, #15803d);
+  color: #fff;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.cookie-btn:hover { transform: translateY(-1px); }
+
+.cookie-btn-secondary {
+  background: #e5e7eb;
+  color: #111827;
+}
+
+@media (max-width: 600px) {
+  #cookie-banner { left: 12px; right: 12px; bottom: 12px; }
+  .cookie-inner { flex-direction: column; align-items: stretch; }
+  .cookie-actions { justify-content: flex-end; }
+}
+
+.article-form-container p {
+  margin-bottom: 2.5rem; /** medzery medzi odstavcami **/
+  text-align: justify;
+  text-justify: inter-word; /* lepšie rozloženie medzier medzi slovami */
+  line-height: 1.8;         /* lepšia čitateľnosť pri dlhších textoch */
+}
+
+.paragraph {
+  text-indent: 3em;     /* odsadenie prvého riadku */
+}
+
+/* Tablet a menšie */
+@media (max-width: 768px) {
+  .logo-title img {
+    display: none; /* skryje logo */
+  }
+  .container {
+    padding: 0px;   /* menšie okraje */
+  }
+    .article-form-container {
+    padding: 0rem;
+    }
+}
+
+
+/* malé mobily */
+@media (max-width: 480px) {
+  .container {
+    padding: 0px;    /* ešte menšie okraje */
+  }
+  .article-form-container {
+    padding: 0rem;
+    }
+}
+
+
+
+/* Articles – mobile first: cez celú šírku */
+.article-form-container {
+  position: static;     /* zruší sticky */
+  width: 100%;
+  max-width: 100%;
+  margin: 0;
+  padding: 1rem;
+}
+
+/* tablet+ – rozumná šírka textového stĺpca */
+@media (min-width: 768px) {
+  .article-form-container {
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 1.5rem;
+  }
+}
+
+/* veľké displeje */
+@media (min-width: 1200px) {
+  .article-form-container {
+    max-width: 700px;
+    padding: 2rem;
+  }
+}
