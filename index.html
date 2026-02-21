@@ -1,332 +1,936 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
+<!doctype html>
+<html lang="en" data-theme="light">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Brainify Books - Puzzles for everyone</title>
 
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XLDEZLHDP1"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
+        <script
+            async
+            src="https://www.googletagmanager.com/gtag/js?id=G-XLDEZLHDP1"
+        ></script>
+        <script>
+            window.dataLayer = window.dataLayer || [];
+            function gtag() {
+                dataLayer.push(arguments);
+            }
+            gtag("js", new Date());
+            gtag("config", "G-XLDEZLHDP1");
+        </script>
 
-      gtag('config', 'G-XLDEZLHDP1');
-    </script>
-    <!-- SEO section -->
+        <meta
+            name="description"
+            content="Brainify Books: puzzle books created by puzzle lovers, for enthusiasts of all ages. Challenge your mind and have fun today."
+        />
+        <link rel="canonical" href="https://www.brainifybooks.com/" />
 
-  <!-- 2) Meta description: 140–160 znakov, jedinečný na stránku -->
-  <meta name="description"
-        content="Brainify Books: puzzle books created by puzzle lovers, for enthusiasts of all ages. Challenge your mind and have fun today.">
+        <meta property="og:type" content="website" />
+        <meta property="og:site_name" content="Brainify Books" />
+        <meta
+            property="og:title"
+            content="Brainify Books — Puzzle books created by puzzle lovers"
+        />
+        <meta
+            property="og:description"
+            content="Puzzle books created by puzzle lovers. Challenge your mind and have fun today."
+        />
+        <meta property="og:url" content="https://www.brainifybooks.com/" />
+        <meta
+            property="og:image"
+            content="https://www.brainifybooks.com/og/brainify-cover.jpg"
+        />
+        <meta property="og:image:alt" content="Brainify Books cover" />
 
-  <!-- 3) Canonical: hlavná URL danej stránky -->
-  <link rel="canonical" href="https://www.brainifybooks.com/">
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta
+            name="twitter:title"
+            content="Brainify Books — Puzzle books created by puzzle lovers"
+        />
+        <meta
+            name="twitter:description"
+            content="Puzzle books created by puzzle lovers. Challenge your mind and have fun today."
+        />
+        <meta
+            name="twitter:image"
+            content="https://www.brainifybooks.com/apple-touch-icon.png"
+        />
 
-  <!-- 4) Open Graph (zdieľanie na FB/LinkedIn) -->
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="Brainify Books">
-  <meta property="og:title" content="Brainify Books — Puzzle books created by puzzle lovers">
-  <meta property="og:description" content="Puzzle books created by puzzle lovers. Challenge your mind and have fun today.">
-  <meta property="og:url" content="https://www.brainifybooks.com/">
+        <link
+            rel="icon"
+            type="image/png"
+            href="/favicon-96x96.png"
+            sizes="96x96"
+        />
+        <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+        <link rel="shortcut icon" href="/favicon.ico" />
+        <link
+            rel="apple-touch-icon"
+            sizes="180x180"
+            href="/apple-touch-icon.png"
+        />
+        <meta name="theme-color" content="#0f172a" />
+        <meta name="robots" content="index,follow,max-image-preview:large" />
 
+        <script type="application/ld+json">
+            {
+                "@context": "https://schema.org",
+                "@type": "Organization",
+                "name": "Brainify Books",
+                "url": "https://www.brainifybooks.com/",
+                "logo": "https://www.brainifybooks.com/icons/logo-512.png",
+                "sameAs": [
+                    "https://www.facebook.com/profile.php?id=61578238405053",
+                    "https://www.instagram.com/brainifybooks/"
+                ]
+            }
+        </script>
 
-  <meta property="og:image" content="https://www.brainifybooks.com/og/brainify-cover.jpg">
-  <meta property="og:image:alt" content="Brainify Books cover">
+        <script type="application/ld+json">
+            [
+                {
+                    "@context": "https://schema.org/",
+                    "@type": "Product",
+                    "name": "2025 Ultimate Mixed Word Search Puzzles",
+                    "description": "290 large-print word searches (18×18), over 10,000 words, and 29 hidden mystery phrases to uncover! Easy-to-read bold letters, fun themed puzzles, full solutions, and crisp white paper — perfect for seniors and puzzle lovers alike.",
+                    "sku": "B0FF35266X",
+                    "image": "https://www.brainifybooks.com/assets/word-search-mixed-2025.png",
+                    "offers": {
+                        "@type": "Offer",
+                        "url": "https://www.amazon.com/dp/B0FF35266X",
+                        "priceCurrency": "USD",
+                        "price": "11.99",
+                        "priceValidUntil": "2037-12-31",
+                        "availability": "https://schema.org/InStock"
+                    },
+                    "aggregateRating": {
+                        "@type": "AggregateRating",
+                        "ratingValue": "4.8",
+                        "reviewCount": "12"
+                    }
+                },
+                {
+                    "@context": "https://schema.org/",
+                    "@type": "Product",
+                    "name": "1000+ Insane Sudoku Large Print Puzzle Book For Adults 2025",
+                    "description": "Ready to test your Sudoku skills? This book includes 1000 ultra-hard 9x9 puzzles with large print and a clear 8.5x11” layout. The perfect gift for Sudoku lovers who crave a real logic challenge – with solutions available online.",
+                    "sku": "B0FWS43GW8",
+                    "image": "https://www.brainifybooks.com/assets/sudoku_insane_1000_2025.png",
+                    "offers": {
+                        "@type": "Offer",
+                        "url": "https://www.amazon.com/dp/B0FWS43GW8",
+                        "priceCurrency": "USD",
+                        "price": "12.99",
+                        "priceValidUntil": "2037-12-31",
+                        "availability": "https://schema.org/InStock"
+                    },
+                    "aggregateRating": {
+                        "@type": "AggregateRating",
+                        "ratingValue": "4.8",
+                        "reviewCount": "9"
+                    }
+                },
+                {
+                    "@context": "https://schema.org/",
+                    "@type": "Product",
+                    "name": "250 Easy Sudoku Large Print Puzzle Book For Adults 2026",
+                    "description": "Book features 250 easy, logic-based Sudoku puzzles designed specifically for beginners and seniors looking for a relaxing brain workout. It guarantees a stress-free experience with a large, easy-to-read layout and includes full solutions so you never get stuck. Ultimately, it makes a perfect gift that provides hours of accessible entertainment while keeping the mind sharp and active.",
+                    "sku": "B0GLDZMGV9",
+                    "image": "https://www.brainifybooks.com/assets/sudoku_easy_250_2026.png",
+                    "offers": {
+                        "@type": "Offer",
+                        "url": "https://www.amazon.com/dp/B0GLDZMGV9",
+                        "priceCurrency": "USD",
+                        "price": "9.99",
+                        "priceValidUntil": "2037-12-31",
+                        "availability": "https://schema.org/InStock"
+                    },
+                    "aggregateRating": {
+                        "@type": "AggregateRating",
+                        "ratingValue": "5.0",
+                        "reviewCount": "2"
+                    }
+                },
+                {
+                    "@context": "https://schema.org/",
+                    "@type": "Product",
+                    "name": "50 Easy Sudoku Large Print Puzzle Book For Adults 2026",
+                    "description": "Book features 50 easy, logic-based Sudoku puzzles designed specifically for beginners and seniors looking for a relaxing brain workout. It guarantees a stress-free experience with a large, easy-to-read layout and includes full solutions so you never get stuck. Ultimately, it makes a perfect gift that provides hours of accessible entertainment while keeping the mind sharp and active.",
+                    "sku": "B0GLDZMGV9",
+                    "image": "https://www.brainifybooks.com/assets/sudoku_easy_50_adults_2026.png",
+                    "offers": {
+                        "@type": "Offer",
+                        "url": "https://brainifybooks.gumroad.com/l/50_easy_sudoku_puzzles_for_adults_2026",
+                        "priceCurrency": "USD",
+                        "price": "0",
+                        "priceValidUntil": "2037-12-31",
+                        "availability": "https://schema.org/InStock"
+                    },
+                    "aggregateRating": {
+                        "@type": "AggregateRating",
+                        "ratingValue": "5.0",
+                        "reviewCount": "2"
+                    }
+                }
+            ]
+        </script>
 
-  <!-- 5) Twitter Cards -->
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Brainify Books — Puzzle books created by puzzle lovers">
-  <meta name="twitter:description" content="Puzzle books created by puzzle lovers. Challenge your mind and have fun today.">
+        <link
+            href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap"
+            rel="stylesheet"
+        />
 
-  <meta name="twitter:image" content="https://www.brainifybooks.com/icons/favicon.png"><!-- TODO prerob -->
+        <style>
+            /* --- CSS PREMENNÉ --- */
+            :root {
+                --bg-color: #ffffff;
+                --text-color: #1a1a1a;
+                --nav-bg: #ffffff;
+                --card-bg: #f8f9fa;
+                --border-color: #e5e5e5;
+                --accent-color: #28a745; /* Zelená farba pre nákupné tlačidlá */
+                --accent-hover: #218838;
+                --tag-bg: #e9ecef;
+                --tag-text: #495057;
+            }
 
-  <!-- 6) Favicons a manifest -->
-  <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon.png">
-  <link rel="icon" type="image/png" sizes="16x16" href="icons/favicon.png">
-  <link rel="apple-touch-icon" sizes="180x180" href="icons/favicon.png">
-  <link rel="manifest" href="/site.webmanifest">
-  <meta name="theme-color" content="#0f172a">
+            [data-theme="dark"] {
+                --bg-color: #121212;
+                --text-color: #f1f1f1;
+                --nav-bg: #1e1e1e;
+                --card-bg: #242424;
+                --border-color: #333;
+                --tag-bg: #333;
+                --tag-text: #ced4da;
+            }
 
-  <!-- 8) Indexácia (nepoužívaj noindex na stránkach, ktoré chceš rankingovať) -->
-  <meta name="robots" content="index,follow,max-image-preview:large">
+            * {
+                margin: 0;
+                padding: 0;
+                box-sizing: border-box;
+            }
 
-  <!-- 9) Structured data (JSON-LD) -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Organization",
-    "name": "Brainify Books",
-    "url": "https://www.brainifybooks.com/",
-    "logo": "https://www.brainifybooks.com/icons/logo-512.png",
-    "sameAs": ["https://www.facebook.com/profile.php?id=61578238405053","https://www.instagram.com/brainifybooks/"]
-  }
-  </script>
+            body {
+                font-family: "Inter", sans-serif;
+                background-color: var(--bg-color);
+                color: var(--text-color);
+                transition:
+                    background-color 0.3s,
+                    color 0.3s;
+                line-height: 1.6;
+            }
 
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "WebSite",
-    "name": "Brainify Books",
-    "url": "https://www.brainifybooks.com/",
-  }
-  </script>
+            a {
+                text-decoration: none;
+                color: inherit;
+            }
 
-    <!-- SEO section -->
+            /* --- NAVIGÁCIA --- */
+            header {
+                background-color: var(--nav-bg);
+                border-bottom: 1px solid var(--border-color);
+                position: sticky;
+                top: 0;
+                z-index: 100;
+                padding: 1rem 5%;
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+            }
 
+            .logo-title {
+                display: flex;
+                align-items: center;
+                gap: 1rem;
+                font-size: 1.5rem;
+                font-weight: 700;
+            }
 
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Brainify Books - Puzzles for everyone</title>
-    <link rel="icon" type="image/png" href="icons/favicon.png" />
-    <link rel="stylesheet" href="style.css" />
-</head>
-<body>
-    <div class="container">
+            .logo-title img {
+                width: 30px;
+                height: 30px;
+            }
+
+            nav ul {
+                list-style: none;
+                display: flex;
+                gap: 1.5rem;
+                align-items: center;
+            }
+
+            nav a {
+                font-weight: 600;
+                transition: color 0.2s;
+            }
+            nav a:hover {
+                color: var(--accent-color);
+            }
+
+            #theme-toggle {
+                background: none;
+                border: 1px solid var(--border-color);
+                color: var(--text-color);
+                padding: 0.5rem 1rem;
+                cursor: pointer;
+                border-radius: 5px;
+                font-weight: 600;
+                transition: 0.3s;
+            }
+
+            /* --- HERO SEKCIA --- */
+            .hero {
+                text-align: center;
+                padding: 4rem 1rem;
+                max-width: 800px;
+                margin: 0 auto;
+            }
+
+            .hero h1 {
+                font-size: 3rem;
+                margin-bottom: 0.5rem;
+            }
+            .hero p {
+                font-size: 1.2rem;
+                opacity: 0.8;
+            }
+
+            /* --- KNIHY (GRID) --- */
+            .books-section {
+                padding: 2rem 5%;
+                max-width: 1200px;
+                margin: 0 auto;
+            }
+            .books-grid {
+                display: grid;
+                grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+                gap: 2rem;
+                margin-top: 2rem;
+            }
+
+            .book-card {
+                background-color: var(--card-bg);
+                border: 1px solid var(--border-color);
+                border-radius: 8px;
+                padding: 1.5rem;
+                display: flex;
+                flex-direction: column;
+                transition: transform 0.2s;
+                height: 100%; /* Zabezpečí, že karta vyplní celý gridový priestor */
+            }
+
+            .book-card:hover {
+                transform: translateY(-5px);
+            }
+
+            .book-image img {
+                width: 100%;
+                height: auto;
+                aspect-ratio: 3/4;
+                object-fit: cover;
+                border-radius: 4px;
+                margin-bottom: 1rem;
+                background-color: #ddd; /* Placeholder */
+            }
+
+            .book-title {
+                font-size: 1.2rem;
+                margin-bottom: 0.2rem;
+            }
+            .book-author {
+                font-size: 0.9rem;
+                font-weight: 600;
+                color: var(--accent-color);
+                margin-bottom: 1rem;
+            }
+            .book-description {
+                font-size: 0.9rem;
+                margin-bottom: 0.5rem; /* Zmenšený okraj, lebo pod tým bude tlačidlo */
+                opacity: 0.8;
+                flex-grow: 1; /* Pomáha flexboxu */
+
+                /* Orezanie textu */
+                display: -webkit-box;
+                -webkit-line-clamp: 4;
+                -webkit-box-orient: vertical;
+                overflow: hidden;
+            }
+
+            /* Táto trieda sa pridá cez JS, keď používateľ klikne na tlačidlo */
+            .book-description.expanded {
+                -webkit-line-clamp: unset;
+            }
+
+            .book-description {
+                font-size: 0.9rem;
+                margin-bottom: 0.5rem; /* Zmenšený okraj, lebo pod tým bude tlačidlo */
+                opacity: 0.8;
+                flex-grow: 1; /* Pomáha flexboxu */
+
+                /* Orezanie textu */
+                display: -webkit-box;
+                -webkit-line-clamp: 4;
+                -webkit-box-orient: vertical;
+                overflow: hidden;
+            }
+
+            /* Táto trieda sa pridá cez JS, keď používateľ klikne na tlačidlo */
+            .book-description.expanded {
+                -webkit-line-clamp: unset;
+            }
+
+            /* Dizajn pre tlačidlo Read more */
+            .read-more-btn {
+                color: var(--accent-color);
+                cursor: pointer;
+                font-size: 0.85rem;
+                font-weight: 600;
+                margin-bottom: 1.5rem;
+                display: inline-block;
+                align-self: flex-start; /* Aby nebolo roztiahnuté na celú šírku */
+            }
+
+            .read-more-btn:hover {
+                text-decoration: underline;
+            }
+
+            .book-meta {
+                display: flex;
+                flex-wrap: wrap;
+                gap: 0.5rem;
+                margin-bottom: 1.5rem;
+            }
+
+            .book-tag {
+                background-color: var(--tag-bg);
+                color: var(--tag-text);
+                padding: 0.2rem 0.6rem;
+                border-radius: 4px;
+                font-size: 0.75rem;
+                font-weight: 600;
+            }
+
+            .btn {
+                display: block;
+                text-align: center;
+                background-color: var(--accent-color);
+                color: #fff;
+                padding: 0.75rem 1.5rem;
+                border-radius: 5px;
+                font-weight: 600;
+                transition: background-color 0.3s;
+
+                /* --- NOVÉ: Vždy zarovná tlačidlo na úplný spodok karty --- */
+                margin-top: auto;
+            }
+            .btn:hover {
+                background-color: var(--accent-hover);
+            }
+            .btn.disabled {
+                background-color: var(--border-color);
+                color: var(--text-color);
+                pointer-events: none;
+                opacity: 0.7;
+            }
+
+            /* --- KONTAKTNÝ FORMULÁR --- */
+            .contact-section {
+                padding: 4rem 5%;
+                max-width: 600px;
+                margin: 0 auto;
+            }
+            .contact-section h2 {
+                text-align: center;
+                margin-bottom: 2rem;
+                font-size: 2rem;
+            }
+
+            form {
+                display: flex;
+                flex-direction: column;
+                gap: 1rem;
+            }
+
+            input,
+            textarea {
+                width: 100%;
+                padding: 0.8rem;
+                border: 1px solid var(--border-color);
+                border-radius: 5px;
+                background-color: var(--bg-color);
+                color: var(--text-color);
+                font-family: inherit;
+            }
+
+            button[type="submit"] {
+                border: none;
+                cursor: pointer;
+                font-size: 1rem;
+            }
+
+            /* --- FOOTER & SOCIÁLNE SIETE --- */
+            footer {
+                background-color: var(--card-bg);
+                border-top: 1px solid var(--border-color);
+                text-align: center;
+                padding: 2rem 5%;
+                margin-top: 2rem;
+            }
+
+            .social-links {
+                display: flex;
+                justify-content: center;
+                gap: 1rem;
+                margin-bottom: 1rem;
+            }
+            .social-links a {
+                font-weight: 600;
+            }
+            .social-links a:hover {
+                color: var(--accent-color);
+            }
+
+            /* --- COOKIE BANNER --- */
+            #cookie-banner {
+                position: fixed;
+                bottom: 0;
+                left: 0;
+                width: 100%;
+                background-color: var(--nav-bg);
+                border-top: 1px solid var(--border-color);
+                padding: 1rem 5%;
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                z-index: 1000;
+                box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.1);
+            }
+            .cookie-actions {
+                display: flex;
+                gap: 1rem;
+            }
+            .cookie-btn {
+                padding: 0.5rem 1rem;
+                border-radius: 4px;
+                border: none;
+                cursor: pointer;
+                font-weight: 600;
+            }
+            .cookie-btn-primary {
+                background-color: var(--accent-color);
+                color: white;
+            }
+            .cookie-btn-secondary {
+                background-color: transparent;
+                border: 1px solid var(--border-color);
+                color: var(--text-color);
+            }
+
+            /* --- RESPONZIVITA PRE MOBILY --- */
+                    @media (max-width: 768px) {
+                        .logo-text {
+                            display: none; /* Toto skryje text Brainify Books */
+                        }
+
+                        /* Pre istotu mierne zmenšíme medzery v navigácii, aby sa tam "Books", "Blog", "Contact" a "Dark mode" pohodlne vošli */
+                        nav ul {
+                            gap: 0.8rem;
+                            font-size: 0.9rem;
+                        }
+
+                        /* Trochu zmenšíme aj padding hlavičky na mobile */
+                        header {
+                            padding: 1rem 3%;
+                        }
+        </style>
+    </head>
+    <body>
         <header>
-           <header>
-    <div class="logo-title">
-        <img src="icons/favicon.png" alt="Brainify Books logo">
-        <span>Brainify Books</span>
-    </div>
-    <p class="subtitle">From puzzle lovers, for puzzle lovers</p>
-            <div class="contact-info">
-               
-                 <div class="contact-item">
-                    <a href="https://www.instagram.com/brainifybooks/" target="_blank">
-                        <img src="icons/instagram-logo.png" alt="Brainify Books Instagram" width="50" height="40"/>
-                    </a>
-                    <a href="https://pinterest.com/brainifybooks/" target="_blank">
-                        <img src="icons/pinterest-logo.png" alt="Brainify Books Pinterest" width="40" height="40"/>
-                    </a>
-                    <a href="https://www.youtube.com/@brainify_books" target="_blank">
-                        <img src="icons/youtube-logo.png" alt="Brainify Books YouTube" width="50" height="40"/>
-                    </a>
-                    <a href="https://www.tiktok.com/@brainify_books" target="_blank">
-                        <img src="icons/tiktok-logo.svg" alt="Brainify Books TikTok" width="50" height="40"/>
-                    </a>
-                     <a href="https://www.facebook.com/profile.php?id=61578238405053" target="_blank">
-                        <img src="icons/fblogo.png" alt="Brainify Books Facebook" width="40" height="40"/>
-                    </a>
-                    <!-- <a href="https://www.goodreads.com/author/show/56824107.Brainify_Books" target="_blank">
-                        <img src="icons/goodreads.png" alt="Brainify Books Goodreads" width="40" height="40"/>
-                    </a> -->
-                </div>
-                 <div class="contact-item">your@brainifybooks.com</div>
-                 <div class="contact-item">
-                    <a href="articles.html">Articles & Tips</a>
-                </div>
+            <div class="logo-title">
+                <img src="apple-touch-icon.png" alt="Brainify Books logo" />
+                <span class="logo-text">Brainify Books</span>
             </div>
+            <nav>
+                <ul>
+                    <li><a href="#books">Books</a></li>
+                    <li><a href="/blog">Blog</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <li><button id="theme-toggle">🌙 Dark Mode</button></li>
+                </ul>
+            </nav>
         </header>
 
-        <div class="main-content">
-            <div class="books-section">
-                <div class="books-grid">
+        <section class="hero">
+            <h1>Brainify Books</h1>
+            <p>
+                From puzzle lovers, for puzzle lovers. Challenge your mind and
+                have fun today.
+            </p>
+        </section>
 
-
-
-                    <!-- 1. kniha -->
-                    <div class="book-card">
-                        <div class="book-image">
-                            <a href="https://www.amazon.com/dp/B0FF35266X" target="_blank">
-                                <img src="assets/word-search-mixed-2025.png" alt="" />
-                            </a>
-                        </div>
-                        <div class="book-content">
-                            <div>
-                                <h3 class="book-title">2025 Ultimate Mixed Word Search Puzzles</h3>
-                                <p class="book-author">Word search puzzles with secrets</p>
-                                <p class="book-description"> 
-
-
-290 large-print word searches (18×18), over 10,000 words, and 29 hidden mystery phrases to uncover! Easy-to-read bold letters, fun themed puzzles, full solutions, and crisp white paper — perfect for seniors and puzzle lovers alike.
-
-
-                                </p>
-                            </div>
-                            <div class="book-footer">
-                                <div class="book-meta">
-                                    <span class="book-pages">219 pages</span>
-                                    <span class="book-pages">290 puzzles</span>
-                                    <span class="book-pages">8.5x11</span>
-                                    <span class="book-pages">10000+ words</span>
-                                    <span class="book-pages">2025</span>
-                                    <span class="book-pages">Large print</span>
-                                    <span class="book-pages">Paperback</span>
-                                    <span class="book-pages">29 Hidden Phrases</span>
-                                    
-                                    <!-- <span class="book-price">12 €</span> -->
-                                </div>
-                                <a href="https://www.amazon.com/dp/B0FF35266X" class="contact-btn">Show the book</a>
-                            </div>
-                        </div>
+        <section id="books" class="books-section">
+            <div class="books-grid">
+                <div class="book-card">
+                    <a
+                        href="https://www.amazon.com/dp/B0FF35266X"
+                        target="_blank"
+                        class="book-image"
+                    >
+                        <img
+                            src="assets/word-search-mixed-2025.png"
+                            alt="2025 Ultimate Mixed Word Search Puzzles"
+                        />
+                    </a>
+                    <h3 class="book-title">2025 Ultimate Mixed Word Search</h3>
+                    <p class="book-author">Word search puzzles with secrets</p>
+                    <div class="book-meta">
+                        <span class="book-tag">219 pages</span>
+                        <span class="book-tag">290 puzzles</span>
+                        <span class="book-tag">Large print</span>
+                        <span class="book-tag">29 Hidden Phrases</span>
                     </div>
+                    <p class="book-description">
+                        290 large-print word searches (18×18), over 10,000
+                        words, and 29 hidden mystery phrases to uncover!
+                        Easy-to-read bold letters, full solutions, and crisp
+                        white paper.
+                    </p>
+                    <a
+                        href="https://www.amazon.com/dp/B0FF35266X"
+                        target="_blank"
+                        class="btn"
+                        rel="nofollow sponsored"
+                        >Buy on Amazon</a
+                    >
+                </div>
 
-                    <!-- 2. kniha -->
-                    <div class="book-card">
-                        <div class="book-image">
-                            <a href="">
-                                <img src="assets/comming.png" alt="" />
-                            </a>
-                        </div>
-                        <div class="book-content">
-                            <div>
-                                <h3 class="book-title">Sudoku 1000 Insane</h3>
-                                <p class="book-author">Sudoku series</p>
-                                <p class="book-description">Sudoku book...</p>
-                            </div>
-                            <div class="book-footer">
-                                <div class="book-meta">
-                                    <span class="book-pages">...</span>
-                                    <span class="book-pages">...</span>
-                                    <span class="book-pages">2025</span>
-                                    <!-- <span class="book-price">15 €</span> -->
-                                </div>
-                                <a href="" class="contact-btn">Show the book</a>
-                            </div>
-                        </div>
+                <div class="book-card">
+                    <a
+                        href="https://www.amazon.com/dp/B0FWS43GW8"
+                        target="_blank"
+                        class="book-image"
+                    >
+                        <img
+                            src="assets/sudoku_insane_1000_2025.png"
+                            alt="Sudoku 1000 Insane difficulty 2025 Puzzles"
+                        />
+                    </a>
+                    <h3 class="book-title">Sudoku 1000 Insane Difficulty</h3>
+                    <p class="book-author">Sudoku series</p>
+                    <div class="book-meta">
+                        <span class="book-tag">184 pages</span>
+                        <span class="book-tag">1000+ puzzles</span>
+                        <span class="book-tag">Large print</span>
+                        <span class="book-tag">Bonus inside</span>
                     </div>
+                    <p class="book-description">
+                        Made for those who have conquered every “hard” level and
+                        are searching for a real challenge. 1000 insanely
+                        difficult Sudoku puzzles – solved purely logically.
+                    </p>
+                    <a
+                        href="https://www.amazon.com/dp/B0FWS43GW8"
+                        target="_blank"
+                        class="btn"
+                        >Buy on Amazon</a
+                    >
+                </div>
 
-                    <!-- 3. kniha -->
-                    <div class="book-card">
-                        <div class="book-image">
-                            <a href="">
-                                <img src="assets/comming.png" alt="" />
-                            </a>
-                        </div>
-                        <div class="book-content">
-                            <div>
-                                <h3 class="book-title">Sudoku 500 Insane</h3>
-                                <p class="book-author">Sudoku series</p>
-                                <p class="book-description">Sudoku book...</p>
-                            </div>
-                            <div class="book-footer">
-                                <div class="book-meta">
-                                   <span class="book-pages">...</span>
-                                    <span class="book-pages">...</span>
-                                    <span class="book-pages">2025</span>
-                                    <!-- <span class="book-price">18 €</span> -->
-                                </div>
-                                <a href="" class="contact-btn">Show the book</a>
-                            </div>
-                        </div>
+                <div class="book-card">
+                    <a
+                        href="https://www.amazon.com/dp/B0GLDZMGV9"
+                        target="_blank"
+                        class="book-image"
+                    >
+                        <img
+                            src="assets/sudoku_easy_250_2026.png"
+                            alt="Sudoku Easy 250 Puzzles For Beginners 2026"
+                        />
+                    </a>
+                    <h3 class="book-title">Sudoku Easy 250 Puzzles 2026</h3>
+                    <p class="book-author">Sudoku series</p>
+                    <div class="book-meta">
+                        <span class="book-tag">167 pages</span>
+                        <span class="book-tag">250 puzzles</span>
+                        <span class="book-tag">Solutions inside</span>
                     </div>
+                    <p class="book-description">
+                        250 easy, logic-based Sudoku puzzles designed
+                        specifically for beginners and seniors looking for a
+                        relaxing brain workout. Guarantees a stress-free
+                        experience.
+                    </p>
+                    <a
+                        href="https://www.amazon.com/dp/B0GLDZMGV9"
+                        target="_blank"
+                        class="btn"
+                        >Buy on Amazon</a
+                    >
+                </div>
 
-                    <!-- 4. kniha -->
-                    <div class="book-card">
-                        <div class="book-image">
-                            <a href="">
-                                <img src="assets/comming.png" alt="" />
-                            </a>
-                        </div>
-                        <div class="book-content">
-                            <div>
-                                <h3 class="book-title">Sudoku 250 Insane</h3>
-                                <p class="book-author">Sudoku series</p>
-                                <p class="book-description">Sudoku book...</p>
-                            </div>
-                            <div class="book-footer">
-                                <div class="book-meta">
-                                    <span class="book-pages">...</span>
-                                    <span class="book-pages">...</span>
-                                    <span class="book-pages">2025</span>
-                                    <!-- <span class="book-price">20 €</span> -->
-                                </div>
-                                <a href="" class="contact-btn">Show the book</a>
-                            </div>
-                        </div>
+                <div class="book-card">
+                    <a
+                        href="https://brainifybooks.gumroad.com/l/50_easy_sudoku_puzzles_for_adults_2026"
+                        target="_blank"
+                        class="book-image"
+                    >
+                        <img
+                            src="assets/sudoku_easy_50_adults_2026.png"
+                            alt="Sudoku 50 Easy Puzzles 2026 For Beginners"
+                        />
+                    </a>
+                    <h3 class="book-title">Sudoku 50 Easy Puzzles 2026</h3>
+                    <p class="book-author">Sudoku Free series</p>
+                    <div class="book-meta">
+                        <span class="book-tag">72 pages</span>
+                        <span class="book-tag">50 puzzles</span>
+                        <span class="book-tag">E-Book</span>
                     </div>
+                    <p class="book-description">
+                        Dive into the Sudoku Free series with this 2026 edition
+                        e-book featuring 50 easy, large-print puzzles perfect
+                        for beginners. Stress-free brain training.
+                    </p>
+                    <a
+                        href="https://brainifybooks.gumroad.com/l/50_easy_sudoku_puzzles_for_adults_2026"
+                        target="_blank"
+                        class="btn"
+                        >Get on Gumroad</a
+                    >
+                </div>
 
-                    <!-- 5. kniha -->
-                    <div class="book-card">
-                        <div class="book-image">
-                            <a href="">
-                                <img src="assets/comming.png" alt="" />
-                            </a>
-                        </div>
-                        <div class="book-content">
-                            <div>
-                                <h3 class="book-title">Sudoku 500 Hard</h3>
-                                <p class="book-author">Sudoku series</p>
-                                <p class="book-description">Sudoku book...</p>
-                            </div>
-                            <div class="book-footer">
-                                <div class="book-meta">
-                                    <span class="book-pages">...</span>
-                                    <span class="book-pages">...</span>
-                                    <span class="book-pages">2025</span>
-                                    <!-- <span class="book-price">16 €</span> -->
-                                </div>
-                                <a href="" class="contact-btn">Show the book</a>
-                            </div>
-                        </div>
+                <div class="book-card">
+                    <div class="book-image">
+                        <img src="assets/comming.png" alt="Coming soon" />
                     </div>
+                    <h3 class="book-title">Sudoku 500 Hard</h3>
+                    <p class="book-author">Sudoku series</p>
+                    <div class="book-meta">
+                        <span class="book-tag">Coming 2025</span>
+                    </div>
+                    <p class="book-description">
+                        Get ready for a new collection of hard Sudoku puzzles
+                        designed to push your limits. Get ready for a new
+                        collection of hard Sudoku puzzles designed to push your
+                        limits. Get ready for a new collection of hard Sudoku
+                        puzzles designed to push your limits. Get ready for a
+                        new collection of hard Sudoku puzzles designed to push
+                        your limits. Get ready for a new collection of hard
+                        Sudoku puzzles designed to push your limits.
+                    </p>
+                    <span class="btn disabled">Coming Soon</span>
+                </div>
 
-                    <!-- 6. kniha -->
-                    <div class="book-card">
-                        <div class="book-image">
-                            <a href="">
-                                <img src="assets/comming.png" alt="" />
-                            </a>
-                        </div>
-                        <div class="book-content">
-                            <div>
-                                <h3 class="book-title">Sudoku 1000 Hard</h3>
-                                <p class="book-author">Sudoku series</p>
-                                <p class="book-description">Sudoku book...</p>
-                            </div>
-                            <div class="book-footer">
-                                <div class="book-meta">
-                                    <span class="book-pages">...</span>
-                                    <span class="book-pages">...</span>
-                                    <span class="book-pages">2025</span>
-                                    <!-- <span class="book-price">17 €</span> -->
-                                </div>
-                                <a href="" class="contact-btn">Show the book</a>
-                            </div>
-                        </div>
+                <div class="book-card">
+                    <div class="book-image">
+                        <img src="assets/comming.png" alt="Coming soon" />
                     </div>
+                    <h3 class="book-title">Sudoku 1000 Hard</h3>
+                    <p class="book-author">Sudoku series</p>
+                    <div class="book-meta">
+                        <span class="book-tag">Coming 2025</span>
+                    </div>
+                    <p class="book-description">
+                        The ultimate test of logic. 1000 hard Sudoku puzzles in
+                        one massive collection.
+                    </p>
+                    <span class="btn disabled">Coming Soon</span>
                 </div>
             </div>
+        </section>
 
-            <!-- Kontakt -->
-            <div class="contact-section">
-                <div class="contact-form-container">
-                    <h2 class="form-title">Contact us</h2>
-                    <form class="contact-form" onsubmit="sendMessage(event)">
-                        <div class="form-group">
-                            <label for="name">Name</label>
-                            <input type="text" id="name" name="name" required>
-                        </div>
-                        <div class="form-group">
-                            <label for="email">Email</label>
-                            <input type="email" id="email" name="email" required>
-                        </div>
-                        
-                        <div class="form-group">
-                            <label for="message">Message</label>
-                            <textarea id="message" name="message" rows="4" placeholder="Send us message..." required></textarea>
-                        </div>
-                        
-                        <button type="submit" class="submit-btn">Send</button>
-                    </form>
-                </div>
+        <section id="contact" class="contact-section">
+            <h2>Contact us</h2>
+            <form id="contact-form">
+                <input type="text" id="name" placeholder="Name" required />
+                <input type="email" id="email" placeholder="Email" required />
+                <textarea
+                    id="message"
+                    rows="5"
+                    placeholder="Send us message..."
+                    required
+                ></textarea>
+                <button type="submit" class="btn">Send</button>
+                <p
+                    style="
+                        text-align: center;
+                        margin-top: 1rem;
+                        font-size: 0.9rem;
+                    "
+                >
+                    Or email us at:
+                    <a
+                        href="mailto:your@brainifybooks.com"
+                        style="color: var(--accent-color)"
+                        >your@brainifybooks.com</a
+                    >
+                </p>
+            </form>
+        </section>
+
+        <footer>
+            <div class="social-links">
+                <a
+                    href="https://www.instagram.com/brainifybooks/"
+                    target="_blank"
+                >
+                    <img
+                        src="icons/instagram-logo.png"
+                        alt="Instagram"
+                        width="40"
+                        height="40"
+                    />
+                </a>
+                <a href="https://pinterest.com/brainifybooks/" target="_blank">
+                    <img
+                        src="icons/pinterest-logo.png"
+                        alt="Pinterest"
+                        width="40"
+                        height="40"
+                    />
+                </a>
+                <a
+                    href="https://www.youtube.com/@brainify_books"
+                    target="_blank"
+                >
+                    <img
+                        src="icons/youtube-logo.png"
+                        alt="YouTube"
+                        width="40"
+                        height="40"
+                    />
+                </a>
+                <a
+                    href="https://www.tiktok.com/@brainify_books"
+                    target="_blank"
+                >
+                    <img
+                        src="icons/tiktok-logo.svg"
+                        alt="TikTok"
+                        width="40"
+                        height="40"
+                    />
+                </a>
+                <a
+                    href="https://www.facebook.com/brainifybooks/"
+                    target="_blank"
+                >
+                    <img
+                        src="icons/fblogo.png"
+                        alt="Facebook"
+                        width="40"
+                        height="40"
+                    />
+                </a>
+            </div>
+            <p>&copy; 2025-2026 Brainify Books. All rights reserved.</p>
+        </footer>
+
+        <div id="cookie-banner" style="display: none">
+            <p>
+                To improve your experience, we use cookies. You can change your
+                selection at any time.
+            </p>
+            <div class="cookie-actions">
+                <button
+                    id="cookie-decline"
+                    class="cookie-btn cookie-btn-secondary"
+                >
+                    Reject
+                </button>
+                <button
+                    id="cookie-accept"
+                    class="cookie-btn cookie-btn-primary"
+                >
+                    Accept
+                </button>
             </div>
         </div>
-    </div>
 
-    <!-- Cookie banner -->
-<div id="cookie-banner" role="region" aria-label="Cookies usage" style="display:none">
-  <div class="cookie-inner">
-    <p class="cookie-text">
-     To improve your experience, we use cookies (only necessary; optionally for statistics).
-You can change your selection at any time.
-      <a href="#" id="cookie-more" class="cookie-link">Learn more</a>
-    </p>
-    <div class="cookie-actions">
-      <button id="cookie-decline" class="cookie-btn cookie-btn-secondary">Reject</button>
-      <button id="cookie-accept" class="cookie-btn">Accept</button>
-    </div>
-  </div>
-</div>
-    <script src="cookies.js"></script>
-    <script src="contactus.js"></script>
-</body>
+        <script>
+            // --- 1. Dark/Light Mode ---
+            const toggleBtn = document.getElementById("theme-toggle");
+            const htmlElement = document.documentElement;
+
+            const savedTheme = localStorage.getItem("theme");
+            if (savedTheme) {
+                htmlElement.setAttribute("data-theme", savedTheme);
+                updateBtnText(savedTheme);
+            }
+
+            toggleBtn.addEventListener("click", () => {
+                const currentTheme = htmlElement.getAttribute("data-theme");
+                const newTheme = currentTheme === "light" ? "dark" : "light";
+
+                htmlElement.setAttribute("data-theme", newTheme);
+                localStorage.setItem("theme", newTheme);
+                updateBtnText(newTheme);
+            });
+
+            function updateBtnText(theme) {
+                toggleBtn.textContent =
+                    theme === "dark" ? "☀️ Light Mode" : "🌙 Dark Mode";
+            }
+
+            // --- 2. Formulár ---
+            document
+                .getElementById("contact-form")
+                .addEventListener("submit", (e) => {
+                    e.preventDefault();
+                    alert(
+                        "Thank you! Your message has been sent. (This is a frontend preview)",
+                    );
+                    e.target.reset();
+                });
+
+            // --- 3. Cookie Banner ---
+            const cookieBanner = document.getElementById("cookie-banner");
+            const btnAccept = document.getElementById("cookie-accept");
+            const btnDecline = document.getElementById("cookie-decline");
+
+            // Zobraz banner ak ešte nebol odsúhlasený
+            if (!localStorage.getItem("cookiesAccepted")) {
+                cookieBanner.style.display = "flex";
+            }
+
+            btnAccept.addEventListener("click", () => {
+                localStorage.setItem("cookiesAccepted", "true");
+                cookieBanner.style.display = "none";
+                // Sem môžeš pridať spúšťanie Google Analytics tagov
+            });
+
+            btnDecline.addEventListener("click", () => {
+                localStorage.setItem("cookiesAccepted", "false");
+                cookieBanner.style.display = "none";
+            });
+
+            // --- 4. Read More Logika ---
+            document.addEventListener("DOMContentLoaded", () => {
+                const descriptions =
+                    document.querySelectorAll(".book-description");
+
+                descriptions.forEach((desc) => {
+                    // Skontrolujeme, či je skutočná výška textu väčšia ako zobrazená (čiže či je text orezaný)
+                    if (desc.scrollHeight > desc.clientHeight) {
+                        // Vytvoríme klikateľný element
+                        const btn = document.createElement("span");
+                        btn.classList.add("read-more-btn");
+                        btn.textContent = "Read more";
+
+                        // Vložíme ho do HTML presne za odsek s textom
+                        desc.parentNode.insertBefore(btn, desc.nextSibling);
+
+                        // Čo sa stane po kliknutí na mobiloch aj na PC
+                        btn.addEventListener("click", () => {
+                            desc.classList.toggle("expanded");
+                            // Zmena textu podľa toho, či je to rozbalené alebo zabalené
+                            btn.textContent = desc.classList.contains(
+                                "expanded",
+                            )
+                                ? "Show less"
+                                : "Read more";
+                        });
+                    }
+                });
+            });
+        </script>
+    </body>
 </html>
