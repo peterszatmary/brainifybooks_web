@@ -1,0 +1,1381 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta
+            name="description"
+            content="Master advanced Sudoku techniques with our interactive visualizer. Learn strategies like X-Wing, Skyscraper, XY-Wing, and Unique Rectangles with step-by-step animations."
+        />
+        <meta
+            name="keywords"
+            content="Sudoku techniques, advanced Sudoku strategies, Sudoku visualizer, how to solve Sudoku, X-Wing, XY-Wing, Skyscraper, Unique Rectangle, Sudoku tutorial, BrainifyBooks"
+        />
+        <meta name="author" content="BrainifyBooks" />
+
+        <meta
+            property="og:title"
+            content="Advanced Sudoku Technique Visualizer - BrainifyBooks"
+        />
+        <meta
+            property="og:description"
+            content="Learn and visualize advanced Sudoku solving strategies step-by-step. Interactive animations for X-Wing, XY-Wing, Empty Rectangle, and more."
+        />
+        <meta property="og:type" content="website" />
+        <meta
+            property="og:url"
+            content="https://brainifybooks.com/sudoku_techniques.html"
+        />
+        <meta
+            property="og:image"
+            content="https://brainifybooks.com/TODO.jpg"
+        />
+        <meta property="og:site_name" content="BrainifyBooks" />
+
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta
+            name="twitter:title"
+            content="Advanced Sudoku Technique Visualizer"
+        />
+        <meta
+            name="twitter:description"
+            content="Interactive step-by-step visualizer for learning advanced Sudoku strategies."
+        />
+        <meta
+            name="twitter:image"
+            content="https://brainifybooks.com/TODO.jpg"
+        />
+        <meta
+            name="viewport"
+            content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"
+        />
+        <title>Advanced Sudoku Technique Visualizer - BrainifyBooks</title>
+
+        <meta
+            name="description"
+            content="Master advanced Sudoku techniques with our interactive visualizer. Learn strategies like X-Wing, Skyscraper, W-Wing, and Unique Rectangles with step-by-step animations."
+        />
+        <meta
+            name="keywords"
+            content="Sudoku techniques, advanced Sudoku strategies, Sudoku visualizer, W-Wing, X-Wing, XY-Wing, Skyscraper, Unique Rectangle, Sudoku tutorial, BrainifyBooks"
+        />
+        <meta name="author" content="BrainifyBooks" />
+
+        <style>
+            :root {
+                --bg-color: #f4f7f6;
+                --sidebar-bg: #ffffff;
+                --text-main: #333333;
+                --border-color: #cccccc;
+                --border-thick: #222222;
+                --btn-bg: #e9ecef;
+                --btn-hover: #dee2e6;
+                --btn-active: #007bff;
+                --btn-stop: #dc3545;
+                --btn-stop-hover: #c82333;
+                --btn-repeat: #28a745;
+                --btn-repeat-hover: #218838;
+                --hl-blue-bg: #cce5ff;
+                --hl-blue-txt: #0056b3;
+                --hl-purple-bg: #e2d9f3;
+                --hl-purple-txt: #563d7c;
+                --hl-red-bg: #f8d7da;
+                --hl-red-txt: #dc3545;
+                --hl-green-bg: #d4edda;
+                --hl-green-txt: #155724;
+                --hl-orange-bg: #ffe8cc;
+                --hl-orange-txt: #d9480f;
+                --brand-color: #2c3e50;
+            }
+
+            * {
+                box-sizing: border-box;
+                font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+            }
+
+            body {
+                margin: 0;
+                padding: 0;
+                background-color: var(--bg-color);
+                color: var(--text-main);
+                display: flex;
+                flex-direction: column;
+                height: 100vh;
+                overflow-y: auto;
+            }
+
+            /* --- MOBILE HEADER & BRANDING --- */
+            .mobile-header {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                padding: 12px 20px;
+                background-color: var(--sidebar-bg);
+                border-bottom: 1px solid var(--border-color);
+                z-index: 200;
+                position: relative;
+            }
+
+            .hamburger {
+                background: none;
+                border: none;
+                font-size: 1.8rem;
+                cursor: pointer;
+                color: var(--text-main);
+                padding: 5px;
+                line-height: 1;
+            }
+
+            .brand-logo {
+                display: inline-block;
+                font-size: 1.5rem;
+                font-weight: 800;
+                color: var(--brand-color);
+                text-decoration: none;
+                letter-spacing: 0.5px;
+            }
+            .brand-logo span {
+                color: var(--btn-active);
+            }
+
+            .brand-header-desktop {
+                display: none;
+            } /* Hidden on mobile */
+
+            /* --- SIDEBAR & MENU --- */
+            .sidebar {
+                width: 100%;
+                background-color: var(--sidebar-bg);
+                display: flex;
+                flex-direction: column;
+                position: relative;
+            }
+
+            .sidebar-content {
+                display: none; /* Hidden by default on mobile */
+                flex-direction: column;
+                gap: 8px;
+                padding: 15px 20px 25px 20px;
+                background-color: var(--sidebar-bg);
+                position: absolute;
+                top: 100%; /* Drops down below mobile header */
+                left: 0;
+                right: 0;
+                z-index: 100;
+                max-height: calc(100vh - 60px);
+                overflow-y: auto;
+                border-bottom: 2px solid var(--border-color);
+                box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+            }
+
+            .sidebar-content.open {
+                display: flex;
+            }
+
+            .section-label {
+                font-size: 0.85rem;
+                font-weight: bold;
+                color: #888;
+                text-transform: uppercase;
+                margin-top: 10px;
+                margin-bottom: 5px;
+            }
+
+            /* Buttons */
+            .tech-btn {
+                padding: 12px 15px;
+                background-color: var(--btn-bg);
+                border: none;
+                border-radius: 6px;
+                cursor: pointer;
+                font-size: 0.95rem;
+                text-align: left;
+                transition: all 0.2s ease;
+                font-weight: 500;
+            }
+
+            .tech-btn:hover {
+                background-color: var(--btn-hover);
+            }
+            .tech-btn.active {
+                background-color: var(--btn-active);
+                color: white;
+                box-shadow: 0 4px 6px rgba(0, 123, 255, 0.3);
+            }
+
+            /* --- MAIN CONTENT & LAYOUT --- */
+            .main-content {
+                flex: 1;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                padding: 20px 10px;
+                width: 100%;
+            }
+
+            h2 {
+                margin-top: 0;
+                font-size: 1.2rem;
+                color: var(--text-main);
+            }
+
+            /* Playback Controls */
+            .controls-container {
+                width: 100%;
+                max-width: 500px;
+                display: flex;
+                gap: 10px;
+                margin-bottom: 10px;
+            }
+
+            .ctrl-btn {
+                flex: 1;
+                padding: 10px;
+                border: none;
+                border-radius: 6px;
+                color: white;
+                font-weight: bold;
+                cursor: pointer;
+                transition: background-color 0.2s;
+                font-size: 0.95rem;
+            }
+            .btn-stop {
+                background-color: var(--btn-stop);
+            }
+            .btn-stop:hover {
+                background-color: var(--btn-stop-hover);
+            }
+            .btn-stop:disabled {
+                background-color: #e4a1a8;
+                cursor: not-allowed;
+            }
+            .btn-repeat {
+                background-color: var(--btn-repeat);
+            }
+            .btn-repeat:hover {
+                background-color: var(--btn-repeat-hover);
+            }
+            .btn-repeat:disabled {
+                background-color: #a3dcae;
+                cursor: not-allowed;
+            }
+
+            /* Responsive Sudoku Board */
+            .board-container {
+                width: 100%;
+                max-width: 500px;
+                margin-bottom: 15px;
+                display: flex;
+                justify-content: center;
+            }
+
+            .sudoku-board {
+                width: 100%;
+                aspect-ratio: 1 / 1;
+                display: grid;
+                grid-template-columns: repeat(9, 1fr);
+                grid-template-rows: repeat(9, 1fr);
+                border: 3px solid var(--border-thick);
+                background-color: white;
+                box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+            }
+
+            .sudoku-cell {
+                border-right: 1px solid var(--border-color);
+                border-bottom: 1px solid var(--border-color);
+                position: relative;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+            }
+
+            .border-right-thick {
+                border-right: 2px solid var(--border-thick);
+            }
+            .border-bottom-thick {
+                border-bottom: 2px solid var(--border-thick);
+            }
+
+            .cell-value {
+                font-size: clamp(18px, 6vw, 32px);
+                font-weight: bold;
+                color: var(--text-main);
+            }
+
+            .candidates-grid {
+                display: grid;
+                grid-template-columns: repeat(3, 1fr);
+                grid-template-rows: repeat(3, 1fr);
+                width: 100%;
+                height: 100%;
+                padding: 1px;
+            }
+
+            .candidate {
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                font-size: clamp(8px, 2.5vw, 13px);
+                color: #aaa;
+                line-height: 1;
+            }
+
+            /* Highlight Classes */
+            .cell-bg-green {
+                background-color: var(--hl-green-bg) !important;
+            }
+            .val-green {
+                color: var(--hl-green-txt) !important;
+            }
+
+            .cand-hl {
+                font-weight: 900;
+                border-radius: 50%;
+                width: clamp(12px, 3.5vw, 18px);
+                height: clamp(12px, 3.5vw, 18px);
+                display: flex;
+                justify-content: center;
+                align-items: center;
+            }
+
+            .cand-blue {
+                background-color: var(--hl-blue-bg);
+                color: var(--hl-blue-txt);
+            }
+            .cand-purple {
+                background-color: var(--hl-purple-bg);
+                color: var(--hl-purple-txt);
+            }
+            .cand-orange {
+                background-color: var(--hl-orange-bg);
+                color: var(--hl-orange-txt);
+            }
+            .cand-red {
+                background-color: var(--hl-red-bg);
+                color: var(--hl-red-txt);
+                text-decoration: line-through;
+            }
+
+            /* Explanation Box */
+            .explanation-box {
+                width: 100%;
+                max-width: 500px;
+                background: white;
+                padding: 20px;
+                border-radius: 10px;
+                box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+                border-left: 5px solid var(--btn-active);
+                min-height: 130px;
+            }
+
+            .explanation-box h3 {
+                margin-top: 0;
+                color: var(--btn-active);
+                margin-bottom: 10px;
+                font-size: 1.1rem;
+            }
+            .explanation-box p {
+                margin: 5px 0 0 0;
+                line-height: 1.5;
+                font-size: 0.95rem;
+            }
+            .step-badge {
+                display: inline-block;
+                padding: 3px 8px;
+                background: #333;
+                color: white;
+                border-radius: 4px;
+                font-size: 0.75rem;
+                margin-right: 8px;
+                vertical-align: middle;
+            }
+
+            /* --- DESKTOP LAYOUT OVERRIDES --- */
+            @media (min-width: 850px) {
+                body {
+                    flex-direction: row;
+                    overflow: hidden;
+                }
+
+                .mobile-header {
+                    display: none;
+                } /* Hide mobile top bar */
+
+                .brand-header-desktop {
+                    display: block;
+                    padding: 20px 20px 10px 20px;
+                    text-align: center;
+                    border-bottom: 2px solid var(--border-color);
+                    margin-bottom: 10px;
+                }
+                .back-link {
+                    display: inline-block;
+                    margin-top: 8px;
+                    font-size: 0.85rem;
+                    color: #666;
+                    text-decoration: none;
+                    transition: color 0.2s;
+                }
+                .back-link:hover {
+                    color: var(--btn-active);
+                }
+
+                .sidebar {
+                    width: 320px;
+                    height: 100vh;
+                    border-right: 1px solid var(--border-color);
+                }
+
+                .sidebar-content {
+                    position: static;
+                    display: flex !important;
+                    flex: 1;
+                    padding: 0 20px 20px 20px;
+                    box-shadow: none;
+                    border-bottom: none;
+                }
+
+                .main-content {
+                    overflow-y: auto;
+                    padding: 40px;
+                }
+                .explanation-box {
+                    font-size: 1.05rem;
+                }
+            }
+        </style>
+    </head>
+    <body>
+        <div class="sidebar">
+            <div class="mobile-header">
+                <a href="https://brainifybooks.com" class="brand-logo"
+                    >Brainify Books</a
+                >
+                <button
+                    class="hamburger"
+                    onclick="toggleMenu()"
+                    aria-label="Toggle Menu"
+                >
+                    ☰
+                </button>
+            </div>
+
+            <div class="brand-header-desktop">
+                <a href="https://brainifybooks.com" class="brand-logo"
+                    >Brainify Books</a
+                >
+                <br />
+                <a href="https://brainifybooks.com" class="back-link"
+                    >← Back to Homepage</a
+                >
+            </div>
+
+            <div class="sidebar-content" id="sidebar-menu">
+                <h2>Techniques</h2>
+
+                <div class="section-label">Basics & Subsets</div>
+                <button
+                    class="tech-btn"
+                    onclick="triggerScenario('nakedSingle', this)"
+                >
+                    1. Naked Single
+                </button>
+                <button
+                    class="tech-btn"
+                    onclick="triggerScenario('hiddenSingle', this)"
+                >
+                    2. Hidden Single
+                </button>
+                <button
+                    class="tech-btn"
+                    onclick="triggerScenario('nakedPair', this)"
+                >
+                    3. Naked Pair
+                </button>
+                <button
+                    class="tech-btn"
+                    onclick="triggerScenario('subset', this)"
+                >
+                    4. Pointing Subset
+                </button>
+                <button
+                    class="tech-btn"
+                    onclick="triggerScenario('intersection', this)"
+                >
+                    5. Intersection (Claiming)
+                </button>
+
+                <div class="section-label">Wings & Chains</div>
+                <button
+                    class="tech-btn"
+                    onclick="triggerScenario('skyscraper', this)"
+                >
+                    6. Skyscraper
+                </button>
+                <button
+                    class="tech-btn"
+                    onclick="triggerScenario('xwing', this)"
+                >
+                    7. X-Wing
+                </button>
+                <button
+                    class="tech-btn"
+                    onclick="triggerScenario('xyWing', this)"
+                >
+                    8. XY-Wing
+                </button>
+                <button
+                    class="tech-btn"
+                    onclick="triggerScenario('xyzWing', this)"
+                >
+                    9. XYZ-Wing
+                </button>
+                <button
+                    class="tech-btn"
+                    onclick="triggerScenario('wWing', this)"
+                >
+                    10. W-Wing
+                </button>
+                <button
+                    class="tech-btn"
+                    onclick="triggerScenario('remotePairs', this)"
+                >
+                    11. Remote Pairs
+                </button>
+                <button
+                    class="tech-btn"
+                    onclick="triggerScenario('simpleColoring', this)"
+                >
+                    12. Simple Coloring
+                </button>
+
+                <div class="section-label">Rectangles & Advanced</div>
+                <button
+                    class="tech-btn"
+                    onclick="triggerScenario('uniqueRectangle', this)"
+                >
+                    13. Unique Rectangle
+                </button>
+                <button
+                    class="tech-btn"
+                    onclick="triggerScenario('hiddenRectangle', this)"
+                >
+                    14. Hidden Rectangle
+                </button>
+                <button
+                    class="tech-btn"
+                    onclick="triggerScenario('emptyRectangle', this)"
+                >
+                    15. Empty Rectangle
+                </button>
+                <button
+                    class="tech-btn"
+                    onclick="triggerScenario('bugPlus', this)"
+                >
+                    16. BUG + 1
+                </button>
+            </div>
+        </div>
+
+        <div class="main-content">
+            <div class="board-container">
+                <div id="board" class="sudoku-board"></div>
+            </div>
+
+            <div class="controls-container">
+                <button
+                    id="btn-stop"
+                    class="ctrl-btn btn-stop"
+                    onclick="stopAnimation()"
+                    disabled
+                >
+                    ⏹ Stop
+                </button>
+                <button
+                    id="btn-repeat"
+                    class="ctrl-btn btn-repeat"
+                    onclick="repeatAnimation()"
+                    disabled
+                >
+                    🔁 Repeat
+                </button>
+            </div>
+
+            <div id="explanation" class="explanation-box">
+                <h3>Welcome</h3>
+                <p>
+                    Select a technique from the sidebar to visualize how it
+                    works step-by-step.
+                </p>
+            </div>
+        </div>
+
+        <script>
+            // --- 0. HAMBURGER MENU LOGIC ---
+            function toggleMenu() {
+                const menu = document.getElementById("sidebar-menu");
+                menu.classList.toggle("open");
+            }
+
+            // --- 1. STATE MANAGEMENT ---
+            let boardState = [];
+            let activeAnimationSequence = 0;
+            let isAnimationRunning = false;
+
+            // Stored state for repeating
+            let currentScenarioId = null;
+            let currentBtnEl = null;
+
+            function resetState() {
+                boardState = Array.from({ length: 81 }, () => ({
+                    val: null,
+                    cands: [],
+                    cellHl: null,
+                    candHl: {},
+                }));
+            }
+
+            function setCands(r, c, candsArray) {
+                boardState[r * 9 + c].cands = [...candsArray];
+            }
+            function hlCand(r, c, candsArray, colorClass) {
+                candsArray.forEach((cand) => {
+                    boardState[r * 9 + c].candHl[cand] = colorClass;
+                });
+            }
+            function rmCand(r, c, candsArray) {
+                boardState[r * 9 + c].cands = boardState[
+                    r * 9 + c
+                ].cands.filter((v) => !candsArray.includes(v));
+                candsArray.forEach((cand) => {
+                    delete boardState[r * 9 + c].candHl[cand];
+                });
+            }
+            function setVal(r, c, val) {
+                boardState[r * 9 + c].val = val;
+                boardState[r * 9 + c].cands = [];
+            }
+            function hlCell(r, c, colorClass) {
+                boardState[r * 9 + c].cellHl = colorClass;
+            }
+
+            // --- 2. DOM RENDERING ---
+            function initDOMBoard() {
+                const board = document.getElementById("board");
+                board.innerHTML = "";
+                for (let r = 0; r < 9; r++) {
+                    for (let c = 0; c < 9; c++) {
+                        const cell = document.createElement("div");
+                        cell.className = "sudoku-cell";
+                        if (c === 2 || c === 5)
+                            cell.classList.add("border-right-thick");
+                        if (r === 2 || r === 5)
+                            cell.classList.add("border-bottom-thick");
+                        cell.id = `cell-${r}-${c}`;
+                        board.appendChild(cell);
+                    }
+                }
+            }
+
+            function renderBoard() {
+                for (let r = 0; r < 9; r++) {
+                    for (let c = 0; c < 9; c++) {
+                        const cellObj = boardState[r * 9 + c];
+                        const cellEl = document.getElementById(
+                            `cell-${r}-${c}`,
+                        );
+                        cellEl.innerHTML = "";
+                        cellEl.className = "sudoku-cell";
+                        if (c === 2 || c === 5)
+                            cellEl.classList.add("border-right-thick");
+                        if (r === 2 || r === 5)
+                            cellEl.classList.add("border-bottom-thick");
+
+                        if (cellObj.cellHl)
+                            cellEl.classList.add(`cell-bg-${cellObj.cellHl}`);
+
+                        if (cellObj.val !== null) {
+                            const valDiv = document.createElement("div");
+                            valDiv.className = "cell-value";
+                            if (cellObj.cellHl === "green")
+                                valDiv.classList.add("val-green");
+                            valDiv.textContent = cellObj.val;
+                            cellEl.appendChild(valDiv);
+                        } else if (cellObj.cands.length > 0) {
+                            const gridDiv = document.createElement("div");
+                            gridDiv.className = "candidates-grid";
+                            for (let i = 1; i <= 9; i++) {
+                                const candDiv = document.createElement("div");
+                                candDiv.className = "candidate";
+                                if (cellObj.cands.includes(i)) {
+                                    candDiv.textContent = i;
+                                    if (cellObj.candHl[i]) {
+                                        candDiv.classList.add("cand-hl");
+                                        candDiv.classList.add(
+                                            `cand-${cellObj.candHl[i]}`,
+                                        );
+                                    }
+                                }
+                                gridDiv.appendChild(candDiv);
+                            }
+                            cellEl.appendChild(gridDiv);
+                        }
+                    }
+                }
+            }
+
+            // --- 3. CONTROLS LOGIC ---
+            function updateControls(running, hasScenario) {
+                isAnimationRunning = running;
+                document.getElementById("btn-stop").disabled = !running;
+                document.getElementById("btn-repeat").disabled = !hasScenario;
+            }
+
+            function stopAnimation() {
+                if (!isAnimationRunning) return;
+                activeAnimationSequence++; // Breaks the async loop
+                updateControls(false, currentScenarioId !== null);
+                document.getElementById("explanation").innerHTML +=
+                    `<p style="color: var(--hl-red-txt); font-weight: bold; margin-top: 10px;"><em>Animation stopped.</em></p>`;
+            }
+
+            function repeatAnimation() {
+                if (currentScenarioId && currentBtnEl) {
+                    triggerScenario(currentScenarioId, currentBtnEl);
+                }
+            }
+
+            // --- 4. SCENARIO DEFINITIONS ---
+            const scenarios = {
+                nakedSingle: {
+                    title: "Naked Single",
+                    setup: () => {
+                        setCands(0, 0, [5]);
+                        setCands(0, 1, [2, 3, 5]);
+                        setCands(1, 0, [5, 8]);
+                    },
+                    steps: [
+                        {
+                            name: "Identify",
+                            text: "Cell R1C1 has only one possible candidate remaining: 5.",
+                            action: () => hlCand(0, 0, [5], "blue"),
+                        },
+                        {
+                            name: "Target",
+                            text: "Because 5 is the only option left, no other candidates can exist in this cell.",
+                            action: () => {},
+                        },
+                        {
+                            name: "Resolve",
+                            text: "We safely place the number 5 into R1C1.",
+                            action: () => {
+                                rmCand(0, 0, [5]);
+                                setVal(0, 0, 5);
+                                hlCell(0, 0, "green");
+                            },
+                        },
+                    ],
+                },
+                hiddenSingle: {
+                    title: "Hidden Single",
+                    setup: () => {
+                        setCands(0, 0, [1, 2]);
+                        setCands(0, 1, [2, 3]);
+                        setCands(0, 2, [1, 2, 7]);
+                        setCands(0, 3, [1, 3]);
+                    },
+                    steps: [
+                        {
+                            name: "Identify",
+                            text: "In Row 1, candidate 7 only appears in one single cell: R1C3.",
+                            action: () => hlCand(0, 2, [7], "blue"),
+                        },
+                        {
+                            name: "Target",
+                            text: "Since 7 must go somewhere in this row, the other candidates in R1C3 can be eliminated.",
+                            action: () => hlCand(0, 2, [1, 2], "red"),
+                        },
+                        {
+                            name: "Resolve",
+                            text: "The other candidates are removed, and 7 is placed in R1C3.",
+                            action: () => {
+                                setVal(0, 2, 7);
+                                hlCell(0, 2, "green");
+                            },
+                        },
+                    ],
+                },
+                nakedPair: {
+                    title: "Naked Pair",
+                    setup: () => {
+                        setCands(0, 0, [2, 3]);
+                        setCands(0, 1, [2, 3]);
+                        setCands(0, 2, [1, 2, 3]);
+                        setCands(0, 8, [1, 2, 9]);
+                    },
+                    steps: [
+                        {
+                            name: "Identify",
+                            text: "Cells R1C1 and R1C2 contain exactly the same two candidates: 2 and 3.",
+                            action: () => {
+                                hlCand(0, 0, [2, 3], "blue");
+                                hlCand(0, 1, [2, 3], "blue");
+                            },
+                        },
+                        {
+                            name: "Target",
+                            text: "These two cells lock up 2 and 3 for the entire row. We target 2 and 3 in all other cells in Row 1.",
+                            action: () => {
+                                hlCand(0, 2, [2, 3], "red");
+                                hlCand(0, 8, [2], "red");
+                            },
+                        },
+                        {
+                            name: "Resolve",
+                            text: "We safely remove 2 and 3 from the rest of the row.",
+                            action: () => {
+                                rmCand(0, 2, [2, 3]);
+                                rmCand(0, 8, [2]);
+                            },
+                        },
+                    ],
+                },
+                subset: {
+                    title: "Pointing Subset",
+                    setup: () => {
+                        setCands(0, 0, [5, 8]);
+                        setCands(0, 1, [5, 9]);
+                        setCands(1, 2, [1, 2]);
+                        setCands(0, 5, [2, 5]);
+                        setCands(0, 8, [5, 7]);
+                    },
+                    steps: [
+                        {
+                            name: "Identify",
+                            text: "In Block 1, candidate 5 is restricted entirely to Row 1 (R1C1 and R1C2).",
+                            action: () => {
+                                hlCand(0, 0, [5], "blue");
+                                hlCand(0, 1, [5], "blue");
+                            },
+                        },
+                        {
+                            name: "Target",
+                            text: "Because '5' for Block 1 must be in Row 1, no other cell in Row 1 outside this block can contain 5.",
+                            action: () => {
+                                hlCand(0, 5, [5], "red");
+                                hlCand(0, 8, [5], "red");
+                            },
+                        },
+                        {
+                            name: "Resolve",
+                            text: "We remove candidate 5 from the rest of the row.",
+                            action: () => {
+                                rmCand(0, 5, [5]);
+                                rmCand(0, 8, [5]);
+                            },
+                        },
+                    ],
+                },
+                intersection: {
+                    title: "Intersection (Claiming)",
+                    setup: () => {
+                        setCands(1, 0, [7, 8]);
+                        setCands(2, 0, [7, 9]);
+                        setCands(1, 1, [3, 7]);
+                        setCands(2, 2, [4, 7]);
+                    },
+                    steps: [
+                        {
+                            name: "Identify",
+                            text: "Look at Column 1. Candidate 7 ONLY appears inside Block 1 (cells R2C1 and R3C1).",
+                            action: () => {
+                                hlCand(1, 0, [7], "blue");
+                                hlCand(2, 0, [7], "blue");
+                            },
+                        },
+                        {
+                            name: "Target",
+                            text: "Because Column 1 MUST contain a 7, it is forced into one of these two cells. Therefore, no other cell in Block 1 can contain a 7.",
+                            action: () => {
+                                hlCand(1, 1, [7], "red");
+                                hlCand(2, 2, [7], "red");
+                            },
+                        },
+                        {
+                            name: "Resolve",
+                            text: "We remove 7 from the rest of Block 1.",
+                            action: () => {
+                                rmCand(1, 1, [7]);
+                                rmCand(2, 2, [7]);
+                            },
+                        },
+                    ],
+                },
+                skyscraper: {
+                    title: "Skyscraper",
+                    setup: () => {
+                        setCands(1, 2, [5]);
+                        setCands(1, 6, [5]);
+                        setCands(7, 2, [5]);
+                        setCands(7, 8, [5]);
+                        setCands(1, 8, [1, 5]);
+                        setCands(7, 6, [2, 5]);
+                    },
+                    steps: [
+                        {
+                            name: "Identify",
+                            text: "Candidate 5 forms a Skyscraper on Rows 2 and 8. The aligned base is on Col 3, the 'roofs' are R2C7 and R8C9.",
+                            action: () => {
+                                hlCand(1, 2, [5], "blue");
+                                hlCand(1, 6, [5], "blue");
+                                hlCand(7, 2, [5], "blue");
+                                hlCand(7, 8, [5], "blue");
+                            },
+                        },
+                        {
+                            name: "Target",
+                            text: "Any cell that sees BOTH roofs cannot contain 5. R2C9 and R8C7 see both.",
+                            action: () => {
+                                hlCand(1, 8, [5], "red");
+                                hlCand(7, 6, [5], "red");
+                            },
+                        },
+                        {
+                            name: "Resolve",
+                            text: "We remove the 5s from the targeted intersections.",
+                            action: () => {
+                                rmCand(1, 8, [5]);
+                                rmCand(7, 6, [5]);
+                            },
+                        },
+                    ],
+                },
+                xwing: {
+                    title: "X-Wing",
+                    setup: () => {
+                        setCands(2, 2, [4]);
+                        setCands(2, 7, [4]);
+                        setCands(6, 2, [4]);
+                        setCands(6, 7, [4]);
+                        setCands(1, 2, [1, 4]);
+                        setCands(8, 7, [2, 4]);
+                    },
+                    steps: [
+                        {
+                            name: "Identify",
+                            text: "Candidate 4 appears exactly twice in Row 3 and Row 7, forming a perfect rectangle on Cols 3 and 8.",
+                            action: () => {
+                                hlCand(2, 2, [4], "blue");
+                                hlCand(2, 7, [4], "blue");
+                                hlCand(6, 2, [4], "blue");
+                                hlCand(6, 7, [4], "blue");
+                            },
+                        },
+                        {
+                            name: "Target",
+                            text: "Because 4 is locked to these rows forming an X shape, no other 4s can exist in Columns 3 and 8.",
+                            action: () => {
+                                hlCand(1, 2, [4], "red");
+                                hlCand(8, 7, [4], "red");
+                            },
+                        },
+                        {
+                            name: "Resolve",
+                            text: "Remove the 4s from the rest of the intersecting columns.",
+                            action: () => {
+                                rmCand(1, 2, [4]);
+                                rmCand(8, 7, [4]);
+                            },
+                        },
+                    ],
+                },
+                xyWing: {
+                    title: "XY-Wing (Y-Wing)",
+                    setup: () => {
+                        setCands(1, 1, [1, 2]);
+                        setCands(1, 7, [2, 3]);
+                        setCands(7, 1, [1, 3]);
+                        setCands(7, 7, [3, 9]);
+                        setCands(2, 7, [3, 5]);
+                    },
+                    steps: [
+                        {
+                            name: "Identify",
+                            text: "We have a Pivot cell R2C2 (1,2) and two Pincers R2C8 (2,3) and R8C2 (1,3). Notice the AB, BC, AC pattern.",
+                            action: () => {
+                                hlCand(1, 1, [1, 2], "blue");
+                                hlCand(1, 7, [2, 3], "purple");
+                                hlCand(7, 1, [1, 3], "purple");
+                            },
+                        },
+                        {
+                            name: "Target",
+                            text: "Regardless of whether the Pivot is 1 or 2, one of the Pincers MUST be 3. Any cell seeing BOTH pincers (like R8C8) cannot be 3.",
+                            action: () => {
+                                hlCand(7, 7, [3], "red");
+                            },
+                        },
+                        {
+                            name: "Resolve",
+                            text: "We eliminate 3 from the intersection.",
+                            action: () => {
+                                rmCand(7, 7, [3]);
+                            },
+                        },
+                    ],
+                },
+                xyzWing: {
+                    title: "XYZ-Wing",
+                    setup: () => {
+                        setCands(1, 1, [1, 2, 3]);
+                        setCands(2, 2, [1, 3]);
+                        setCands(1, 7, [2, 3]);
+                        setCands(1, 2, [3, 8]);
+                        setCands(2, 7, [3, 4]);
+                    },
+                    steps: [
+                        {
+                            name: "Identify",
+                            text: "Pivot R2C2 has 3 candidates (1,2,3). Pincer 1 in the same block R3C3 is (1,3). Pincer 2 in Row 2 R2C8 is (2,3).",
+                            action: () => {
+                                hlCand(1, 1, [1, 2, 3], "blue");
+                                hlCand(2, 2, [1, 3], "purple");
+                                hlCand(1, 7, [2, 3], "purple");
+                            },
+                        },
+                        {
+                            name: "Target",
+                            text: "Candidate '3' is common to all. Any cell that sees ALL THREE of these cells (e.g., R2C3) cannot be 3.",
+                            action: () => {
+                                hlCand(1, 2, [3], "red");
+                            },
+                        },
+                        {
+                            name: "Resolve",
+                            text: "Remove 3 from the target cell.",
+                            action: () => {
+                                rmCand(1, 2, [3]);
+                            },
+                        },
+                    ],
+                },
+                wWing: {
+                    title: "W-Wing",
+                    setup: () => {
+                        setCands(0, 1, [1, 2]);
+                        setCands(7, 8, [1, 2]);
+                        setCands(0, 4, [1, 3]);
+                        setCands(7, 4, [1, 4]);
+                        setCands(0, 8, [2, 5]);
+                    },
+                    steps: [
+                        {
+                            name: "Identify",
+                            text: "Two identical bivalue cells (R1C2 and R8C9) share candidates {1, 2}. There is a strong link on candidate '1' in Column 5 (R1C5 and R8C5).",
+                            action: () => {
+                                hlCand(0, 1, [1, 2], "blue");
+                                hlCand(7, 8, [1, 2], "blue");
+                                hlCand(0, 4, [1], "orange");
+                                hlCand(7, 4, [1], "orange");
+                            },
+                        },
+                        {
+                            name: "Target",
+                            text: "Because of the strong link, either R1C5 or R8C5 MUST be 1. This forces one of our blue bivalue cells to become 2. Any cell seeing BOTH bivalue cells (like R1C9) cannot be 2.",
+                            action: () => {
+                                hlCand(0, 8, [2], "red");
+                            },
+                        },
+                        {
+                            name: "Resolve",
+                            text: "Remove 2 from R1C9.",
+                            action: () => {
+                                rmCand(0, 8, [2]);
+                            },
+                        },
+                    ],
+                },
+                remotePairs: {
+                    title: "Remote Pairs",
+                    setup: () => {
+                        setCands(0, 0, [8, 9]);
+                        setCands(0, 7, [8, 9]);
+                        setCands(8, 7, [8, 9]);
+                        setCands(8, 3, [8, 9]);
+                        setCands(0, 3, [8, 9, 2]);
+                    },
+                    steps: [
+                        {
+                            name: "Identify",
+                            text: "A chain of 4 cells, all with exactly the same pair (8,9). They alternate parity (A-B-A-B).",
+                            action: () => {
+                                hlCand(0, 0, [8, 9], "blue");
+                                hlCand(0, 7, [8, 9], "orange");
+                                hlCand(8, 7, [8, 9], "blue");
+                                hlCand(8, 3, [8, 9], "orange");
+                            },
+                        },
+                        {
+                            name: "Target",
+                            text: "Any cell that sees BOTH an 'orange' and a 'blue' cell in the chain (like R1C4) cannot be 8 or 9.",
+                            action: () => {
+                                hlCand(0, 3, [8, 9], "red");
+                            },
+                        },
+                        {
+                            name: "Resolve",
+                            text: "Eliminate 8 and 9 from the target cell.",
+                            action: () => {
+                                rmCand(0, 3, [8, 9]);
+                            },
+                        },
+                    ],
+                },
+                simpleColoring: {
+                    title: "Simple Coloring",
+                    setup: () => {
+                        setCands(0, 0, [4, 5]);
+                        setCands(0, 7, [4, 8]);
+                        setCands(8, 7, [4, 9]);
+                        setCands(8, 3, [4, 1]);
+                        setCands(0, 3, [4, 2]);
+                    },
+                    steps: [
+                        {
+                            name: "Identify",
+                            text: "We color strong links of candidate 4. R1C1(blue) - R1C8(orange) - R9C8(blue) - R9C4(orange).",
+                            action: () => {
+                                hlCand(0, 0, [4], "blue");
+                                hlCand(0, 7, [4], "orange");
+                                hlCand(8, 7, [4], "blue");
+                                hlCand(8, 3, [4], "orange");
+                            },
+                        },
+                        {
+                            name: "Target",
+                            text: "Cell R1C4 sees a blue (R1C1) and an orange (R9C4) node. One of them MUST be 4, so R1C4 cannot be 4.",
+                            action: () => {
+                                hlCand(0, 3, [4], "red");
+                            },
+                        },
+                        {
+                            name: "Resolve",
+                            text: "Remove candidate 4 from the intersection.",
+                            action: () => {
+                                rmCand(0, 3, [4]);
+                            },
+                        },
+                    ],
+                },
+                uniqueRectangle: {
+                    title: "Unique Rectangle (Type 1)",
+                    setup: () => {
+                        setCands(0, 0, [1, 2]);
+                        setCands(0, 1, [1, 2]);
+                        setCands(3, 0, [1, 2]);
+                        setCands(3, 1, [1, 2, 3]);
+                    },
+                    steps: [
+                        {
+                            name: "Identify",
+                            text: "Four cells form a rectangle sharing candidates 1 and 2. Three of them ONLY have 1 and 2.",
+                            action: () => {
+                                hlCand(0, 0, [1, 2], "blue");
+                                hlCand(0, 1, [1, 2], "blue");
+                                hlCand(3, 0, [1, 2], "blue");
+                                hlCand(3, 1, [1, 2], "blue");
+                            },
+                        },
+                        {
+                            name: "Target",
+                            text: "To avoid a 'Deadly Pattern' (multiple valid solutions), the fourth cell (R4C2) CANNOT be 1 or 2.",
+                            action: () => hlCand(3, 1, [1, 2], "red"),
+                        },
+                        {
+                            name: "Resolve",
+                            text: "Remove 1 and 2 from R4C2, leaving only 3.",
+                            action: () => rmCand(3, 1, [1, 2]),
+                        },
+                    ],
+                },
+                hiddenRectangle: {
+                    title: "Hidden Rectangle",
+                    setup: () => {
+                        setCands(0, 0, [1, 2]);
+                        setCands(0, 1, [1, 2, 3]);
+                        setCands(3, 0, [1, 2, 4]);
+                        setCands(3, 1, [1, 2, 5]);
+                    },
+                    steps: [
+                        {
+                            name: "Identify",
+                            text: "A UR pattern with 1s and 2s. Notice candidate '1' has Strong Links in Row 1 and Row 4 (it only appears in the UR cells for those rows).",
+                            action: () => {
+                                hlCand(0, 0, [1, 2], "blue");
+                                hlCand(0, 1, [1, 2], "blue");
+                                hlCand(3, 0, [1, 2], "blue");
+                                hlCand(3, 1, [1, 2], "blue");
+                                hlCand(0, 0, [1], "orange");
+                                hlCand(0, 1, [1], "orange");
+                            },
+                        },
+                        {
+                            name: "Target",
+                            text: "Because 1 is strongly linked, placing a 2 in R1C1 would force a Deadly Pattern. Therefore, R1C1 CANNOT be 2.",
+                            action: () => hlCand(0, 0, [2], "red"),
+                        },
+                        {
+                            name: "Resolve",
+                            text: "Remove 2 from the cell, leaving it as a Naked Single 1.",
+                            action: () => {
+                                rmCand(0, 0, [2]);
+                            },
+                        },
+                    ],
+                },
+                emptyRectangle: {
+                    title: "Empty Rectangle",
+                    setup: () => {
+                        setCands(0, 1, [2, 5]);
+                        setCands(1, 0, [2, 6]);
+                        setCands(1, 1, [2, 7]);
+                        setCands(1, 2, [2, 8]);
+                        setCands(2, 1, [2, 9]);
+                        setCands(7, 1, [2, 3]);
+                        setCands(7, 7, [2, 4]);
+                        setCands(2, 7, [2, 1]);
+                    },
+                    steps: [
+                        {
+                            name: "Identify",
+                            text: "In Block 1, candidate 2 is confined to a 'cross' shape (Row 2 and Col 2). We also have a strong link on 2 in Row 8.",
+                            action: () => {
+                                hlCand(0, 1, [2], "blue");
+                                hlCand(1, 0, [2], "blue");
+                                hlCand(1, 1, [2], "blue");
+                                hlCand(1, 2, [2], "blue");
+                                hlCand(2, 1, [2], "blue");
+                                hlCand(7, 1, [2], "orange");
+                                hlCand(7, 7, [2], "orange");
+                            },
+                        },
+                        {
+                            name: "Target",
+                            text: "The intersection of the Empty Rectangle's row (Row 2) and the link's end (Col 8) cannot be 2.",
+                            action: () => {
+                                hlCand(2, 7, [2], "red");
+                            },
+                        },
+                        {
+                            name: "Resolve",
+                            text: "Eliminate candidate 2 from R3C8.",
+                            action: () => {
+                                rmCand(2, 7, [2]);
+                            },
+                        },
+                    ],
+                },
+                bugPlus: {
+                    title: "BUG + 1",
+                    setup: () => {
+                        setCands(0, 0, [1, 2, 3]);
+                        setCands(0, 1, [1, 2]);
+                        setCands(1, 0, [2, 3]);
+                    },
+                    steps: [
+                        {
+                            name: "Identify",
+                            text: "Imagine ALL cells have exactly 2 candidates (forming an unsolvable BUG pattern), EXCEPT for R1C1 which has three (1, 2, 3).",
+                            action: () => {
+                                hlCand(0, 0, [1, 2, 3], "blue");
+                                hlCand(0, 1, [1, 2], "orange");
+                                hlCand(1, 0, [2, 3], "orange");
+                            },
+                        },
+                        {
+                            name: "Target",
+                            text: "To break this pattern, the candidate that appears 3 times in the row, column, or block (here, '3') MUST be the solution.",
+                            action: () => {
+                                hlCand(0, 0, [1, 2], "red");
+                                hlCand(0, 0, [3], "green");
+                            },
+                        },
+                        {
+                            name: "Resolve",
+                            text: "The cell is resolved to 3.",
+                            action: () => {
+                                rmCand(0, 0, [1, 2]);
+                                setVal(0, 0, 3);
+                                hlCell(0, 0, "green");
+                            },
+                        },
+                    ],
+                },
+            };
+
+            // --- 5. ANIMATION CONTROLLER ---
+            const sleep = (ms) => new Promise((res) => setTimeout(res, ms));
+
+            async function triggerScenario(scenarioId, btnEl) {
+                // Close mobile menu automatically
+                if (window.innerWidth < 850) {
+                    document
+                        .getElementById("sidebar-menu")
+                        .classList.remove("open");
+                }
+
+                // Save state for repeat functionality
+                currentScenarioId = scenarioId;
+                currentBtnEl = btnEl;
+
+                document
+                    .querySelectorAll(".tech-btn")
+                    .forEach((btn) => btn.classList.remove("active"));
+                if (btnEl) btnEl.classList.add("active");
+
+                activeAnimationSequence++;
+                const currentSeq = activeAnimationSequence;
+                const sc = scenarios[scenarioId];
+                const expBox = document.getElementById("explanation");
+
+                resetState();
+                sc.setup();
+                renderBoard();
+
+                updateControls(true, true);
+
+                // Auto-scroll on mobile
+                if (window.innerWidth < 850) {
+                    document
+                        .querySelector(".board-container")
+                        .scrollIntoView({ behavior: "smooth", block: "start" });
+                }
+
+                expBox.innerHTML = `<h3>${sc.title}</h3><p>Starting configuration loaded. Watch the board.</p>`;
+
+                await sleep(1500);
+                if (currentSeq !== activeAnimationSequence) return;
+
+                for (let i = 0; i < sc.steps.length; i++) {
+                    const step = sc.steps[i];
+                    step.action();
+                    renderBoard();
+
+                    expBox.innerHTML = `<h3>${sc.title}</h3><p><span class="step-badge">Step ${i + 1}: ${step.name}</span>${step.text}</p>`;
+
+                    await sleep(3500);
+                    if (currentSeq !== activeAnimationSequence) return;
+                }
+
+                expBox.innerHTML += `<p style="color: var(--hl-green-txt); font-weight: bold; margin-top: 10px;"><em>Visualization complete!</em></p>`;
+                updateControls(false, true);
+            }
+
+            // --- 6. INITIALIZATION ---
+            document.addEventListener("DOMContentLoaded", () => {
+                initDOMBoard();
+                resetState();
+                renderBoard();
+            });
+        </script>
+    </body>
+</html>

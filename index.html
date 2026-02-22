@@ -155,7 +155,7 @@
                     "@type": "Product",
                     "name": "50 Easy Sudoku Large Print Puzzle Book For Adults 2026",
                     "description": "Book features 50 easy, logic-based Sudoku puzzles designed specifically for beginners and seniors looking for a relaxing brain workout. It guarantees a stress-free experience with a large, easy-to-read layout and includes full solutions so you never get stuck. Ultimately, it makes a perfect gift that provides hours of accessible entertainment while keeping the mind sharp and active.",
-                    "sku": "B0GLDZMGV9",
+                    "sku": "",
                     "image": "https://www.brainifybooks.com/assets/sudoku_easy_50_adults_2026.png",
                     "offers": {
                         "@type": "Offer",
@@ -167,8 +167,29 @@
                     },
                     "aggregateRating": {
                         "@type": "AggregateRating",
-                        "ratingValue": "5.0",
+                        "ratingValue": "0.0",
                         "reviewCount": "2"
+                    }
+                },
+                {
+                    "@context": "https://schema.org/",
+                    "@type": "Product",
+                    "name": "Weekly Medium Sudoku Large Print Relax For Adults 2026",
+                    "description": "Whether you're enjoying your morning coffee or winding down for the evening, this Sudoku collection is the perfect companion. We've designed these medium-difficulty puzzles specifically for a relaxing, frustration-free experience. No more squinting at tiny grids! With a spacious, single-puzzle-per-page layout, you'll have all the room you need to write in your candidates and solve with ease.",
+                    "sku": "",
+                    "image": "https://www.brainifybooks.com/assets/sudoku_2026_7_medium_for_adults.png",
+                    "offers": {
+                        "@type": "Offer",
+                        "url": "https://brainifybooks.gumroad.com/l/weekly_medium_sudoku_lp_for_adults_2026",
+                        "priceCurrency": "USD",
+                        "price": "0",
+                        "priceValidUntil": "2037-12-31",
+                        "availability": "https://schema.org/InStock"
+                    },
+                    "aggregateRating": {
+                        "@type": "AggregateRating",
+                        "ratingValue": "0.0",
+                        "reviewCount": "0"
                     }
                 }
             ]
@@ -314,7 +335,7 @@
                 display: flex;
                 flex-direction: column;
                 transition: transform 0.2s;
-                height: 100%; /* Zabezpečí, že karta vyplní celý gridový priestor */
+                height: 100%;
             }
 
             .book-card:hover {
@@ -328,7 +349,7 @@
                 object-fit: cover;
                 border-radius: 4px;
                 margin-bottom: 1rem;
-                background-color: #ddd; /* Placeholder */
+                background-color: #ddd;
             }
 
             .book-title {
@@ -341,29 +362,12 @@
                 color: var(--accent-color);
                 margin-bottom: 1rem;
             }
-            .book-description {
-                font-size: 0.9rem;
-                margin-bottom: 0.5rem; /* Zmenšený okraj, lebo pod tým bude tlačidlo */
-                opacity: 0.8;
-                flex-grow: 1; /* Pomáha flexboxu */
-
-                /* Orezanie textu */
-                display: -webkit-box;
-                -webkit-line-clamp: 4;
-                -webkit-box-orient: vertical;
-                overflow: hidden;
-            }
-
-            /* Táto trieda sa pridá cez JS, keď používateľ klikne na tlačidlo */
-            .book-description.expanded {
-                -webkit-line-clamp: unset;
-            }
 
             .book-description {
                 font-size: 0.9rem;
-                margin-bottom: 0.5rem; /* Zmenšený okraj, lebo pod tým bude tlačidlo */
+                margin-bottom: 0.5rem;
                 opacity: 0.8;
-                flex-grow: 1; /* Pomáha flexboxu */
+                flex-grow: 1;
 
                 /* Orezanie textu */
                 display: -webkit-box;
@@ -385,7 +389,7 @@
                 font-weight: 600;
                 margin-bottom: 1.5rem;
                 display: inline-block;
-                align-self: flex-start; /* Aby nebolo roztiahnuté na celú šírku */
+                align-self: flex-start;
             }
 
             .read-more-btn:hover {
@@ -417,8 +421,6 @@
                 border-radius: 5px;
                 font-weight: 600;
                 transition: background-color 0.3s;
-
-                /* --- NOVÉ: Vždy zarovná tlačidlo na úplný spodok karty --- */
                 margin-top: auto;
             }
             .btn:hover {
@@ -480,12 +482,16 @@
                 justify-content: center;
                 gap: 1rem;
                 margin-bottom: 1rem;
+                flex-wrap: wrap; /* Oprava pre mobily z predošlej správy */
             }
-            .social-links a {
-                font-weight: 600;
+
+            .social-links a img {
+                transition: transform 0.2s ease-in-out;
+                display: block;
             }
-            .social-links a:hover {
-                color: var(--accent-color);
+
+            .social-links a:hover img {
+                transform: scale(1.15);
             }
 
             /* --- COOKIE BANNER --- */
@@ -525,21 +531,20 @@
             }
 
             /* --- RESPONZIVITA PRE MOBILY --- */
-                    @media (max-width: 768px) {
-                        .logo-text {
-                            display: none; /* Toto skryje text Brainify Books */
-                        }
+            @media (max-width: 768px) {
+                .logo-text {
+                    display: none;
+                }
 
-                        /* Pre istotu mierne zmenšíme medzery v navigácii, aby sa tam "Books", "Blog", "Contact" a "Dark mode" pohodlne vošli */
-                        nav ul {
-                            gap: 0.8rem;
-                            font-size: 0.9rem;
-                        }
+                nav ul {
+                    gap: 0.8rem;
+                    font-size: 0.9rem;
+                }
 
-                        /* Trochu zmenšíme aj padding hlavičky na mobile */
-                        header {
-                            padding: 1rem 3%;
-                        }
+                header {
+                    padding: 1rem 3%;
+                }
+            }
         </style>
     </head>
     <body>
@@ -550,7 +555,8 @@
             </div>
             <nav>
                 <ul>
-                    <li><a href="#books">Books</a></li>
+                    <li><a href="#premium-books">Books</a></li>
+                    <li><a href="#free-books">Free</a></li>
                     <li><a href="/blog">Blog</a></li>
                     <li><a href="#contact">Contact</a></li>
                     <li><button id="theme-toggle">🌙 Dark Mode</button></li>
@@ -566,7 +572,16 @@
             </p>
         </section>
 
-        <section id="books" class="books-section">
+        <section id="premium-books" class="books-section">
+            <h2
+                style="
+                    text-align: center;
+                    margin-bottom: 2rem;
+                    font-size: 2.2rem;
+                "
+            >
+                Premium Puzzle Books
+            </h2>
             <div class="books-grid">
                 <div class="book-card">
                     <a
@@ -586,6 +601,7 @@
                         <span class="book-tag">290 puzzles</span>
                         <span class="book-tag">Large print</span>
                         <span class="book-tag">29 Hidden Phrases</span>
+                        <span class="book-tag">2025</span>
                     </div>
                     <p class="book-description">
                         290 large-print word searches (18×18), over 10,000
@@ -614,12 +630,14 @@
                         />
                     </a>
                     <h3 class="book-title">Sudoku 1000 Insane Difficulty</h3>
-                    <p class="book-author">Sudoku series</p>
+                    <p class="book-author">Sudoku Series</p>
                     <div class="book-meta">
                         <span class="book-tag">184 pages</span>
                         <span class="book-tag">1000+ puzzles</span>
                         <span class="book-tag">Large print</span>
                         <span class="book-tag">Bonus inside</span>
+                        <span class="book-tag">Insane difficulty</span>
+                        <span class="book-tag">2025</span>
                     </div>
                     <p class="book-description">
                         Made for those who have conquered every “hard” level and
@@ -646,11 +664,13 @@
                         />
                     </a>
                     <h3 class="book-title">Sudoku Easy 250 Puzzles 2026</h3>
-                    <p class="book-author">Sudoku series</p>
+                    <p class="book-author">Sudoku Series</p>
                     <div class="book-meta">
                         <span class="book-tag">167 pages</span>
                         <span class="book-tag">250 puzzles</span>
                         <span class="book-tag">Solutions inside</span>
+                        <span class="book-tag">Easy difficulty</span>
+                        <span class="book-tag">2026</span>
                     </div>
                     <p class="book-description">
                         250 easy, logic-based Sudoku puzzles designed
@@ -665,8 +685,42 @@
                         >Buy on Amazon</a
                     >
                 </div>
+            </div>
+        </section>
 
-                <div class="book-card">
+        <section
+            id="free-books"
+            class="books-section"
+            style="
+                background-color: var(--card-bg);
+                padding: 4rem 5%;
+                border-top: 1px solid var(--border-color);
+                border-bottom: 1px solid var(--border-color);
+                max-width: 100%;
+            "
+        >
+            <div
+                style="
+                    max-width: 800px;
+                    margin: 0 auto;
+                    text-align: center;
+                    margin-bottom: 3rem;
+                "
+            >
+                <h2 style="font-size: 2.2rem; margin-bottom: 1rem">
+                    Try Before You Buy
+                </h2>
+                <p style="font-size: 1.1rem; opacity: 0.8">
+                    Not sure yet? Download our free e-books, print them at home,
+                    and test your skills before committing to a full paperback.
+                </p>
+            </div>
+
+            <div class="books-grid" style="max-width: 1200px; margin: 0 auto">
+                <div
+                    class="book-card"
+                    style="background-color: var(--bg-color)"
+                >
                     <a
                         href="https://brainifybooks.gumroad.com/l/50_easy_sudoku_puzzles_for_adults_2026"
                         target="_blank"
@@ -678,11 +732,13 @@
                         />
                     </a>
                     <h3 class="book-title">Sudoku 50 Easy Puzzles 2026</h3>
-                    <p class="book-author">Sudoku Free series</p>
+                    <p class="book-author">Sudoku Free Series</p>
                     <div class="book-meta">
                         <span class="book-tag">72 pages</span>
                         <span class="book-tag">50 puzzles</span>
                         <span class="book-tag">E-Book</span>
+                        <span class="book-tag">Easy difficulty</span>
+                        <span class="book-tag">2026</span>
                     </div>
                     <p class="book-description">
                         Dive into the Sudoku Free series with this 2026 edition
@@ -693,46 +749,51 @@
                         href="https://brainifybooks.gumroad.com/l/50_easy_sudoku_puzzles_for_adults_2026"
                         target="_blank"
                         class="btn"
-                        >Get on Gumroad</a
+                        style="background-color: #000; color: #fff"
+                        >Download for Free</a
                     >
                 </div>
 
-                <div class="book-card">
-                    <div class="book-image">
-                        <img src="assets/comming.png" alt="Coming soon" />
-                    </div>
-                    <h3 class="book-title">Sudoku 500 Hard</h3>
-                    <p class="book-author">Sudoku series</p>
+                <div
+                    class="book-card"
+                    style="background-color: var(--bg-color)"
+                >
+                    <a
+                        href="https://brainifybooks.gumroad.com/l/weekly_medium_sudoku_lp_for_adults_2026"
+                        target="_blank"
+                        class="book-image"
+                    >
+                        <img
+                            src="assets/sudoku_2026_7_medium_for_adults.png"
+                            alt="Weekly Medium Sudoku Large Print Relax For Adults 2026"
+                        />
+                    </a>
+                    <h3 class="book-title">Weekly Medium Sudoku Large Print</h3>
+                    <p class="book-author">Sudoku Free Series</p>
                     <div class="book-meta">
-                        <span class="book-tag">Coming 2025</span>
+                        <span class="book-tag">15 pages</span>
+                        <span class="book-tag">7 puzzles</span>
+                        <span class="book-tag">E-Book</span>
+                        <span class="book-tag">Medium difficulty</span>
+                        <span class="book-tag">2026</span>
                     </div>
                     <p class="book-description">
-                        Get ready for a new collection of hard Sudoku puzzles
-                        designed to push your limits. Get ready for a new
-                        collection of hard Sudoku puzzles designed to push your
-                        limits. Get ready for a new collection of hard Sudoku
-                        puzzles designed to push your limits. Get ready for a
-                        new collection of hard Sudoku puzzles designed to push
-                        your limits. Get ready for a new collection of hard
-                        Sudoku puzzles designed to push your limits.
+                        Whether you're enjoying your morning coffee or winding
+                        down for the evening, this Sudoku collection is the
+                        perfect companion. We've designed these
+                        medium-difficulty puzzles specifically for a relaxing,
+                        frustration-free experience. No more squinting at tiny
+                        grids! With a spacious, single-puzzle-per-page layout,
+                        you'll have all the room you need to write in your
+                        candidates and solve with ease.
                     </p>
-                    <span class="btn disabled">Coming Soon</span>
-                </div>
-
-                <div class="book-card">
-                    <div class="book-image">
-                        <img src="assets/comming.png" alt="Coming soon" />
-                    </div>
-                    <h3 class="book-title">Sudoku 1000 Hard</h3>
-                    <p class="book-author">Sudoku series</p>
-                    <div class="book-meta">
-                        <span class="book-tag">Coming 2025</span>
-                    </div>
-                    <p class="book-description">
-                        The ultimate test of logic. 1000 hard Sudoku puzzles in
-                        one massive collection.
-                    </p>
-                    <span class="btn disabled">Coming Soon</span>
+                    <a
+                        href="https://brainifybooks.gumroad.com/l/weekly_medium_sudoku_lp_for_adults_2026"
+                        target="_blank"
+                        class="btn"
+                        style="background-color: #000; color: #fff"
+                        >Download for Free</a
+                    >
                 </div>
             </div>
         </section>
@@ -775,16 +836,16 @@
                     <img
                         src="icons/instagram-logo.png"
                         alt="Instagram"
-                        width="40"
-                        height="40"
+                        width="30"
+                        height="30"
                     />
                 </a>
                 <a href="https://pinterest.com/brainifybooks/" target="_blank">
                     <img
                         src="icons/pinterest-logo.png"
                         alt="Pinterest"
-                        width="40"
-                        height="40"
+                        width="30"
+                        height="30"
                     />
                 </a>
                 <a
@@ -794,8 +855,8 @@
                     <img
                         src="icons/youtube-logo.png"
                         alt="YouTube"
-                        width="40"
-                        height="40"
+                        width="30"
+                        height="30"
                     />
                 </a>
                 <a
@@ -805,8 +866,8 @@
                     <img
                         src="icons/tiktok-logo.svg"
                         alt="TikTok"
-                        width="40"
-                        height="40"
+                        width="30"
+                        height="30"
                     />
                 </a>
                 <a
@@ -816,11 +877,19 @@
                     <img
                         src="icons/fblogo.png"
                         alt="Facebook"
-                        width="40"
-                        height="40"
+                        width="30"
+                        height="30"
                     />
                 </a>
             </div>
+            <p>
+                <a href="/sudoku_techniques.html"
+                    >Sudoku Technique Visualizer</a
+                >
+            </p>
+            <p>
+                <a href="/qr.html">QR Generator</a>
+            </p>
             <p>&copy; 2025-2026 Brainify Books. All rights reserved.</p>
         </footer>
 
@@ -886,7 +955,6 @@
             const btnAccept = document.getElementById("cookie-accept");
             const btnDecline = document.getElementById("cookie-decline");
 
-            // Zobraz banner ak ešte nebol odsúhlasený
             if (!localStorage.getItem("cookiesAccepted")) {
                 cookieBanner.style.display = "flex";
             }
@@ -894,7 +962,6 @@
             btnAccept.addEventListener("click", () => {
                 localStorage.setItem("cookiesAccepted", "true");
                 cookieBanner.style.display = "none";
-                // Sem môžeš pridať spúšťanie Google Analytics tagov
             });
 
             btnDecline.addEventListener("click", () => {
@@ -908,20 +975,15 @@
                     document.querySelectorAll(".book-description");
 
                 descriptions.forEach((desc) => {
-                    // Skontrolujeme, či je skutočná výška textu väčšia ako zobrazená (čiže či je text orezaný)
                     if (desc.scrollHeight > desc.clientHeight) {
-                        // Vytvoríme klikateľný element
                         const btn = document.createElement("span");
                         btn.classList.add("read-more-btn");
                         btn.textContent = "Read more";
 
-                        // Vložíme ho do HTML presne za odsek s textom
                         desc.parentNode.insertBefore(btn, desc.nextSibling);
 
-                        // Čo sa stane po kliknutí na mobiloch aj na PC
                         btn.addEventListener("click", () => {
                             desc.classList.toggle("expanded");
-                            // Zmena textu podľa toho, či je to rozbalené alebo zabalené
                             btn.textContent = desc.classList.contains(
                                 "expanded",
                             )
