@@ -296,7 +296,7 @@
             }
 
             .cell-value {
-                font-size: clamp(18px, 6vw, 32px);
+                font-size: clamp(18px, 15vw, 32px);
                 font-weight: bold;
                 color: var(--text-main);
             }
@@ -314,8 +314,8 @@
                 display: flex;
                 justify-content: center;
                 align-items: center;
-                font-size: clamp(8px, 2.5vw, 13px);
-                color: #aaa;
+                font-size: clamp(8px, 3vw, 13px);
+                color: #000;
                 line-height: 1;
             }
 
@@ -361,6 +361,7 @@
                 max-width: 500px;
                 background: white;
                 padding: 20px;
+                margin-bottom: 20px;
                 border-radius: 10px;
                 box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
                 border-left: 5px solid var(--btn-active);
@@ -577,6 +578,14 @@
         </div>
 
         <div class="main-content">
+            <div id="explanation" class="explanation-box">
+                <h3>Welcome</h3>
+                <p>
+                    Select a technique from the sidebar to visualize how it
+                    works step-by-step.
+                </p>
+            </div>
+
             <div class="board-container">
                 <div id="board" class="sudoku-board"></div>
             </div>
@@ -588,7 +597,7 @@
                     onclick="stopAnimation()"
                     disabled
                 >
-                    ⏹ Stop
+                    Stop
                 </button>
                 <button
                     id="btn-repeat"
@@ -596,16 +605,8 @@
                     onclick="repeatAnimation()"
                     disabled
                 >
-                    🔁 Repeat
+                    Repeat
                 </button>
-            </div>
-
-            <div id="explanation" class="explanation-box">
-                <h3>Welcome</h3>
-                <p>
-                    Select a technique from the sidebar to visualize how it
-                    works step-by-step.
-                </p>
             </div>
         </div>
 
