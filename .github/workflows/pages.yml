@@ -27,6 +27,9 @@ jobs:
 
       - name: Configure Pages
         uses: actions/configure-pages@v6
+        with:
+          # Turns Pages on for the repository if it is not enabled yet.
+          enablement: true
 
       - name: Upload site
         uses: actions/upload-pages-artifact@v5
