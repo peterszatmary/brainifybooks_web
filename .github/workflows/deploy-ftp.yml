@@ -56,5 +56,7 @@ jobs:
             **/.DS_Store
             **/node_modules/**
             blog/**
+            blog_src/**
+            tools/**
             README.md
             htaccess

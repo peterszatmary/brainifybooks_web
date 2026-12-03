@@ -1,4 +1,6 @@
 User-agent: *
 Disallow: /arc/
+Disallow: /blog_src/
+Disallow: /tools/
 
-Sitemap: https://www.brainifybooks.com/sitemap.xml
+Sitemap: https://brainifybooks.com/sitemap.xml

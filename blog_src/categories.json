@@ -1,0 +1,30 @@
+[
+  {
+    "slug": "hidoku",
+    "path": "/blog/hidoku/",
+    "name": "Hidoku",
+    "seoTitle": "Hidoku | Brainify Books Blog",
+    "description": "Hidoku also known as Hidato or \"Number Snake\" is a  logic puzzle that challenges your mind to create continuous numerical paths."
+  },
+  {
+    "slug": "how-to-solve-puzzles",
+    "path": "/blog/how-to-solve-puzzles/",
+    "name": "How to solve puzzles",
+    "seoTitle": "How to solve puzzles | Brainify Books Blog",
+    "description": "How to solve any puzzle fast and furious."
+  },
+  {
+    "slug": "sudoku",
+    "path": "/blog/sudoku/",
+    "name": "Sudoku",
+    "seoTitle": "Sudoku | Brainify Books Blog",
+    "description": "Sudoku stands as one of the world’s most beloved logic puzzles, captivating millions of players with its deceptively simple rules yet challenging complexity."
+  },
+  {
+    "slug": "word-search",
+    "path": "/blog/word-search/",
+    "name": "Word search",
+    "seoTitle": "Word search | Brainify Books Blog",
+    "description": "All you need to know about Word search puzzles."
+  }
+]

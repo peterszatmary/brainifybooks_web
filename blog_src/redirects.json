@@ -1,0 +1,271 @@
+[
+  {
+    "path": "/word-search/2025/mix/",
+    "target": "https://www.amazon.com/review/create-review/?asin=B0FF35266X",
+    "book": "Word Search 2025 Mixed"
+  },
+  {
+    "path": "/book/word-search/2025/mixed/",
+    "target": "https://www.amazon.com/dp/B0FF35266X",
+    "book": "Word Search 2025 Mixed"
+  },
+  {
+    "path": "/book/sudoku/2025/insane_1000/",
+    "target": "https://www.amazon.com/dp/B0FWS43GW8",
+    "book": "Sudoku 2025 Insane 1000"
+  },
+  {
+    "path": "/book/sudoku/2025/insane_1000/review/",
+    "target": "https://www.amazon.com/review/create-review/?asin=B0FWS43GW8",
+    "book": "Sudoku 2025 Insane 1000"
+  },
+  {
+    "path": "/book/sudoku/2026/easy_250/",
+    "target": "https://www.amazon.com/dp/B0GLDZMGV9",
+    "book": "Sudoku 2026 Easy 250"
+  },
+  {
+    "path": "/book/sudoku/2026/easy_250/review/",
+    "target": "https://www.amazon.com/review/create-review/?asin=B0GLDZMGV9",
+    "book": "Sudoku 2026 Easy 250"
+  },
+  {
+    "path": "/book/sudoku/2026/easy_250/es/",
+    "target": "https://www.amazon.es/dp/B0GLDZMGV9",
+    "book": "Sudoku 2026 Easy 250"
+  },
+  {
+    "path": "/book/sudoku/2026/easy_250/it/",
+    "target": "https://www.amazon.it/dp/B0GLDZMGV9",
+    "book": "Sudoku 2026 Easy 250",
+    "note": "On the old server this address was broken (the rule had no space before its flags)."
+  },
+  {
+    "path": "/book/sudoku/2026/easy_250/fr/",
+    "target": "https://www.amazon.fr/dp/B0GLDZMGV9",
+    "book": "Sudoku 2026 Easy 250"
+  },
+  {
+    "path": "/book/sudoku/2026/easy_250/de/",
+    "target": "https://www.amazon.de/dp/B0GLDZMGV9",
+    "book": "Sudoku 2026 Easy 250"
+  },
+  {
+    "path": "/book/sudoku/2026/easy_250/au/",
+    "target": "https://www.amazon.com.au/dp/B0GLDZMGV9",
+    "book": "Sudoku 2026 Easy 250"
+  },
+  {
+    "path": "/book/sudoku/2026/easy_250/uk/",
+    "target": "https://www.amazon.co.uk/dp/B0GLDZMGV9",
+    "book": "Sudoku 2026 Easy 250"
+  },
+  {
+    "path": "/book/sudoku/2026/easy_250/nl/",
+    "target": "https://www.amazon.nl/dp/B0GLDZMGV9",
+    "book": "Sudoku 2026 Easy 250"
+  },
+  {
+    "path": "/book/sudoku/2026/easy_250/pl/",
+    "target": "https://www.amazon.pl/dp/B0GLDZMGV9",
+    "book": "Sudoku 2026 Easy 250"
+  },
+  {
+    "path": "/book/sudoku/2026/easy_250/se/",
+    "target": "https://www.amazon.se/dp/B0GLDZMGV9",
+    "book": "Sudoku 2026 Easy 250"
+  },
+  {
+    "path": "/book/sudoku/2026/easy_250/jp/",
+    "target": "https://www.amazon.co.jp/dp/B0GLDZMGV9",
+    "book": "Sudoku 2026 Easy 250"
+  },
+  {
+    "path": "/book/sudoku/2026/easy_250/ie/",
+    "target": "https://www.amazon.ie/dp/B0GLDZMGV9",
+    "book": "Sudoku 2026 Easy 250"
+  },
+  {
+    "path": "/book/sudoku/2026/easy_250/be/",
+    "target": "https://www.amazon.com.be/dp/B0GLDZMGV9",
+    "book": "Sudoku 2026 Easy 250"
+  },
+  {
+    "path": "/book/sudoku/2026/easy_250/ca/",
+    "target": "https://www.amazon.ca/dp/B0GLDZMGV9",
+    "book": "Sudoku 2026 Easy 250"
+  },
+  {
+    "path": "/book/sudoku/2026/gumroad/easy_50/",
+    "target": "https://brainifybooks.gumroad.com/l/50_easy_sudoku_puzzles_for_adults_2026",
+    "book": "Gumroad Sudoku 2026 Easy 50"
+  },
+  {
+    "path": "/book/sudoku/2026/hard_easter_500/fr/",
+    "target": "https://www.amazon.fr/dp/B0GLDZMGV9",
+    "book": "Sudoku Easter 2026 Hard 500",
+    "note": "Marked TODO in the old .htaccess: it points at the Easy 250 book until this book has its own address."
+  },
+  {
+    "path": "/book/sudoku/2026/hard_easter_500/de/",
+    "target": "https://www.amazon.de/dp/B0GLDZMGV9",
+    "book": "Sudoku Easter 2026 Hard 500",
+    "note": "Marked TODO in the old .htaccess: it points at the Easy 250 book until this book has its own address."
+  },
+  {
+    "path": "/book/sudoku/2026/hard_easter_500/au/",
+    "target": "https://www.amazon.com.au/dp/B0GLDZMGV9",
+    "book": "Sudoku Easter 2026 Hard 500",
+    "note": "Marked TODO in the old .htaccess: it points at the Easy 250 book until this book has its own address."
+  },
+  {
+    "path": "/book/sudoku/2026/hard_easter_500/uk/",
+    "target": "https://www.amazon.co.uk/dp/B0GLDZMGV9",
+    "book": "Sudoku Easter 2026 Hard 500",
+    "note": "Marked TODO in the old .htaccess: it points at the Easy 250 book until this book has its own address."
+  },
+  {
+    "path": "/book/sudoku/2026/hard_easter_500/nl/",
+    "target": "https://www.amazon.nl/dp/B0GLDZMGV9",
+    "book": "Sudoku Easter 2026 Hard 500",
+    "note": "Marked TODO in the old .htaccess: it points at the Easy 250 book until this book has its own address."
+  },
+  {
+    "path": "/book/sudoku/2026/hard_easter_500/pl/",
+    "target": "https://www.amazon.pl/dp/B0GLDZMGV9",
+    "book": "Sudoku Easter 2026 Hard 500",
+    "note": "Marked TODO in the old .htaccess: it points at the Easy 250 book until this book has its own address."
+  },
+  {
+    "path": "/book/sudoku/2026/hard_easter_500/se/",
+    "target": "https://www.amazon.se/dp/B0GLDZMGV9",
+    "book": "Sudoku Easter 2026 Hard 500",
+    "note": "Marked TODO in the old .htaccess: it points at the Easy 250 book until this book has its own address."
+  },
+  {
+    "path": "/book/sudoku/2026/hard_easter_500/jp/",
+    "target": "https://www.amazon.co.jp/dp/B0GLDZMGV9",
+    "book": "Sudoku Easter 2026 Hard 500",
+    "note": "Marked TODO in the old .htaccess: it points at the Easy 250 book until this book has its own address."
+  },
+  {
+    "path": "/book/sudoku/2026/hard_easter_500/ie/",
+    "target": "https://www.amazon.ie/dp/B0GLDZMGV9",
+    "book": "Sudoku Easter 2026 Hard 500",
+    "note": "Marked TODO in the old .htaccess: it points at the Easy 250 book until this book has its own address."
+  },
+  {
+    "path": "/book/sudoku/2026/hard_easter_500/be/",
+    "target": "https://www.amazon.com.be/dp/B0GLDZMGV9",
+    "book": "Sudoku Easter 2026 Hard 500",
+    "note": "Marked TODO in the old .htaccess: it points at the Easy 250 book until this book has its own address."
+  },
+  {
+    "path": "/book/sudoku/2026/hard_easter_500/ca/",
+    "target": "https://www.amazon.ca/dp/B0GLDZMGV9",
+    "book": "Sudoku Easter 2026 Hard 500",
+    "note": "Marked TODO in the old .htaccess: it points at the Easy 250 book until this book has its own address."
+  },
+  {
+    "path": "/book/sudoku/2026/nightmare_easter_500/",
+    "target": "https://www.amazon.com/dp/B0GLDZMGV9",
+    "book": "Sudoku Easter 2026 Nightmare 500",
+    "note": "Marked TODO in the old .htaccess: it points at the Easy 250 book until this book has its own address."
+  },
+  {
+    "path": "/book/sudoku/2026/nightmare_easter_500/review/",
+    "target": "https://www.amazon.com/review/create-review/?asin=B0GLDZMGV9",
+    "book": "Sudoku Easter 2026 Nightmare 500",
+    "note": "Marked TODO in the old .htaccess: it points at the Easy 250 book until this book has its own address."
+  },
+  {
+    "path": "/book/sudoku/2026/nightmare_easter_500/es/",
+    "target": "https://www.amazon.es/dp/B0GLDZMGV9",
+    "book": "Sudoku Easter 2026 Nightmare 500",
+    "note": "Marked TODO in the old .htaccess: it points at the Easy 250 book until this book has its own address."
+  },
+  {
+    "path": "/book/sudoku/2026/nightmare_easter_500/it/",
+    "target": "https://www.amazon.it/dp/B0GLDZMGV9",
+    "book": "Sudoku Easter 2026 Nightmare 500",
+    "note": "Marked TODO in the old .htaccess: it points at the Easy 250 book until this book has its own address."
+  },
+  {
+    "path": "/book/sudoku/2026/nightmare_easter_500/fr/",
+    "target": "https://www.amazon.fr/dp/B0GLDZMGV9",
+    "book": "Sudoku Easter 2026 Nightmare 500",
+    "note": "Marked TODO in the old .htaccess: it points at the Easy 250 book until this book has its own address."
+  },
+  {
+    "path": "/book/sudoku/2026/nightmare_easter_500/de/",
+    "target": "https://www.amazon.de/dp/B0GLDZMGV9",
+    "book": "Sudoku Easter 2026 Nightmare 500",
+    "note": "Marked TODO in the old .htaccess: it points at the Easy 250 book until this book has its own address."
+  },
+  {
+    "path": "/book/sudoku/2026/nightmare_easter_500/au/",
+    "target": "https://www.amazon.com.au/dp/B0GLDZMGV9",
+    "book": "Sudoku Easter 2026 Nightmare 500",
+    "note": "Marked TODO in the old .htaccess: it points at the Easy 250 book until this book has its own address."
+  },
+  {
+    "path": "/book/sudoku/2026/nightmare_easter_500/uk/",
+    "target": "https://www.amazon.co.uk/dp/B0GLDZMGV9",
+    "book": "Sudoku Easter 2026 Nightmare 500",
+    "note": "Marked TODO in the old .htaccess: it points at the Easy 250 book until this book has its own address."
+  },
+  {
+    "path": "/book/sudoku/2026/nightmare_easter_500/nl/",
+    "target": "https://www.amazon.nl/dp/B0GLDZMGV9",
+    "book": "Sudoku Easter 2026 Nightmare 500",
+    "note": "Marked TODO in the old .htaccess: it points at the Easy 250 book until this book has its own address."
+  },
+  {
+    "path": "/book/sudoku/2026/nightmare_easter_500/pl/",
+    "target": "https://www.amazon.pl/dp/B0GLDZMGV9",
+    "book": "Sudoku Easter 2026 Nightmare 500",
+    "note": "Marked TODO in the old .htaccess: it points at the Easy 250 book until this book has its own address."
+  },
+  {
+    "path": "/book/sudoku/2026/nightmare_easter_500/se/",
+    "target": "https://www.amazon.se/dp/B0GLDZMGV9",
+    "book": "Sudoku Easter 2026 Nightmare 500",
+    "note": "Marked TODO in the old .htaccess: it points at the Easy 250 book until this book has its own address."
+  },
+  {
+    "path": "/book/sudoku/2026/nightmare_easter_500/jp/",
+    "target": "https://www.amazon.co.jp/dp/B0GLDZMGV9",
+    "book": "Sudoku Easter 2026 Nightmare 500",
+    "note": "Marked TODO in the old .htaccess: it points at the Easy 250 book until this book has its own address."
+  },
+  {
+    "path": "/book/sudoku/2026/nightmare_easter_500/ie/",
+    "target": "https://www.amazon.ie/dp/B0GLDZMGV9",
+    "book": "Sudoku Easter 2026 Nightmare 500",
+    "note": "Marked TODO in the old .htaccess: it points at the Easy 250 book until this book has its own address."
+  },
+  {
+    "path": "/book/sudoku/2026/nightmare_easter_500/be/",
+    "target": "https://www.amazon.com.be/dp/B0GLDZMGV9",
+    "book": "Sudoku Easter 2026 Nightmare 500",
+    "note": "Marked TODO in the old .htaccess: it points at the Easy 250 book until this book has its own address."
+  },
+  {
+    "path": "/book/sudoku/2026/nightmare_easter_500/ca/",
+    "target": "https://www.amazon.ca/dp/B0GLDZMGV9",
+    "book": "Sudoku Easter 2026 Nightmare 500",
+    "note": "Marked TODO in the old .htaccess: it points at the Easy 250 book until this book has its own address."
+  },
+  {
+    "path": "/book/sudoku/2026/gumroad/medium_easter_50/",
+    "target": "https://brainifybooks.gumroad.com/l/50_easy_sudoku_puzzles_for_adults_2026",
+    "book": "Sudoku Easter 2026 Medium 50",
+    "note": "Marked TODO in the old .htaccess: it points at the Easy 50 e-book."
+  },
+  {
+    "path": "/book/sudoku/2026/gumroad/insane_easter_50/",
+    "target": "https://brainifybooks.gumroad.com/l/50_easy_sudoku_puzzles_for_adults_2026",
+    "book": "Sudoku Easter 2026 Insane 50",
+    "note": "Marked TODO in the old .htaccess: it points at the Easy 50 e-book."
+  }
+]
